@@ -24,4 +24,8 @@ En Chromium 90.0.4430.93 tampoco... pero creo que es por la vesión que tengo in
 
 De momento haré las pruebas con Chrome 90.0
 
+De momento he conseguido que detecte la Alhambra II, y en principio se abre. No tengo claro cómo funciona getDevices Y requestDevice() todavía... pero al menos esto va funcionando
+
+
+
 
