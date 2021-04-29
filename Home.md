@@ -31,6 +31,11 @@ El prototipo está implementado en los ejemplos index.html / test-01.js
 Voy a seguir lo que puse en este log:  https://github.com/Obijuan/mynotes/wiki/2019_abril_23:-USB-en-Node.js  
 La idea es leer primero el identificador del chip. Para ello iré implementando poco a poco las funciones necesarias....
 
+He hecho un controlTransferOut y no ha dado error... Lo he necesitado para hacer un reset. No sé si ha funcionado, pero al menos no salta una excepción de error... Al imprimir el resultado obtengo esto:
+
+```
+USBOutTransferResult {bytesWritten: 0, status: "ok"}
+```
 
 
 
