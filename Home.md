@@ -35,4 +35,3 @@ La idea es leer primero el identificador del chip. Para ello iré implementando 
 
 
 
-
