@@ -37,6 +37,11 @@ He hecho un controlTransferOut y no ha dado error... Lo he necesitado para hacer
 USBOutTransferResult {bytesWritten: 0, status: "ok"}
 ```
 
+Las siguientes funciones a implementar son:
+
+* ftdi_usb_purge_buffers
+  * ftdi_usb_purge_rx_buffer
+  * ftdi_usb_purge_tx_buffer
 
 
 
