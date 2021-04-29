@@ -26,6 +26,13 @@ De momento haré las pruebas con Chrome 90.0
 
 De momento he conseguido que detecte la Alhambra II, y en principio se abre. No tengo claro cómo funciona getDevices Y requestDevice() todavía... pero al menos esto va funcionando
 
+El prototipo está implementado en los ejemplos index.html / test-01.js
+
+Voy a seguir lo que puse en este log:  https://github.com/Obijuan/mynotes/wiki/2019_abril_23:-USB-en-Node.js  
+La idea es leer primero el identificador del chip. Para ello iré implementando poco a poco las funciones necesarias....
+
+
+
 
 
 
