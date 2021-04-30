@@ -150,9 +150,13 @@ https://stackoverflow.com/questions/56660333/webusb-will-not-connect-because-ano
 
 Si desconectamos la Alhambra II y la volvemos a conectar, automáticamente se volverán a cargar los drivers
 
-### Pendiente de leer
+Estoy implementando la lectura del chip-id... pero es muy extraño... leo 0s en las posiciones indicadas... y luego se construye un númro muy extraño. Hay algo que no encaja... Lo que obtengo es:
 
-https://stackoverflow.com/questions/60790994/webusb-unable-to-claim-interface-error
+```
+Chipid: -5a0f082f
+```
+De momento lo dejo y sigo avanzando por otro lado a ver si descubro algo....
+
 
 
 
