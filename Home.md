@@ -52,5 +52,27 @@ Ya está implementada la función ftdi_set_latency_timer().... y la he escrito a
 
 Tenía la latencia puesta a 16!!! (que es lo más lento!!)
 
+He encontrado un problema al implementar la función ftdi_write_data() para enviar 1 byte. La estoy implementando con un device.transferOut, usando el endpoint (IN_EP) pero obtengo este error:
 
+```
+test-01.js:244 Uncaught (in promise) DOMException: The specified endpoint is not part of a claimed and selected alternate interface.
+```
 
+No tengo claro si es porque estoy usando un Endpoint incorrecto o porque no he llamado a las funciones  
+
+```
+await device.selectConfiguration(1);
+await device.claimInterface(1);
+```
+
+TAmpoco tengo claro qué parámetros usar en las llamadas a esas funciones. Tal cual lo tengo ahora obtendo este error:
+
+```
+Uncaught (in promise) DOMException: Unable to claim interface.
+```
+
+Tengo que aprender más sobre la función claim, y sobre el USB. Todos los detalles del USB se pueden ver con este comando:
+
+```
+lsusb -v -d 0403:6010
+```
