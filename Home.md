@@ -146,13 +146,13 @@ Ya veremos cómo lo solucionamos, pero de momento podemos seguir avanzando! ¡Va
 
 La pista sobre el problema la he encontrado aquí:
 
-https://stackoverflow.com/questions/60790994/webusb-unable-to-claim-interface-error
+https://stackoverflow.com/questions/56660333/webusb-will-not-connect-because-another-device-is-using-the-same-interface
 
 Si desconectamos la Alhambra II y la volvemos a conectar, automáticamente se volverán a cargar los drivers
 
 ### Pendiente de leer
 
-https://stackoverflow.com/questions/56660333/webusb-will-not-connect-because-another-device-is-using-the-same-interface
+https://stackoverflow.com/questions/60790994/webusb-unable-to-claim-interface-error
 
 
 
