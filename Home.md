@@ -124,6 +124,9 @@ await device.selectConfiguration(1);
 
 Comentando las partes que dan errores, vemos que el comando anterior funciona. No soluciona el bug actual, pero al menos esa parte la tengo clara
 
+
+SIIIII!!!!! Ya está solucionado!!!!
+
 ### Pendiente de leer
 
 https://stackoverflow.com/questions/56660333/webusb-will-not-connect-because-another-device-is-using-the-same-interface
