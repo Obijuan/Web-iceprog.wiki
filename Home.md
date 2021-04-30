@@ -44,4 +44,8 @@ Las siguientes funciones a implementar son:
   * ftdi_usb_purge_tx_buffer
 
 
+## Jueves, 30-Abril-2021 
+
+¡Ya he conseguido leer el primer valor de FTDI!!. Estoy probando la función ftdi_get_latency_timer(). Hay que implementarla con un controlTransferIn... Me ha devuelto un status de ok, y un valor 16 en el buffer!!!!!  ¡¡Estamos leyendo!!! 😀️
+
 
