@@ -48,4 +48,9 @@ Las siguientes funciones a implementar son:
 
 ¡Ya he conseguido leer el primer valor de FTDI!!. Estoy probando la función ftdi_get_latency_timer(). Hay que implementarla con un controlTransferIn... Me ha devuelto un status de ok, y un valor 16 en el buffer!!!!!  ¡¡Estamos leyendo!!! 😀️
 
+Ya está implementada la función ftdi_set_latency_timer().... y la he escrito a 1!! Ha funcionado! Ahora la leer se lee siempre 1
+
+Tenía la latencia puesta a 16!!! (que es lo más lento!!)
+
+
 
