@@ -124,4 +124,8 @@ await device.selectConfiguration(1);
 
 Comentando las partes que dan errores, vemos que el comando anterior funciona. No soluciona el bug actual, pero al menos esa parte la tengo clara
 
+### Pendiente de leer
+
+https://stackoverflow.com/questions/60790994/webusb-unable-to-claim-interface-error
+
 
