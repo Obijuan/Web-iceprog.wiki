@@ -144,12 +144,15 @@ sudo modprobe -r ftdi_sio
 Ahora ya sí nos funciona el device.claimInterface(0). Esto en realidad es un bug... porque el ftdi-sio no debe usar el interfaz 0...  
 Ya veremos cómo lo solucionamos, pero de momento podemos seguir avanzando! ¡Vamos!
 
+La pista sobre el problema la he encontrado aquí:
 
+https://stackoverflow.com/questions/60790994/webusb-unable-to-claim-interface-error
 
+Si desconectamos la Alhambra II y la volvemos a conectar, automáticamente se volverán a cargar los drivers
 
 ### Pendiente de leer
 
 https://stackoverflow.com/questions/56660333/webusb-will-not-connect-because-another-device-is-using-the-same-interface
-https://stackoverflow.com/questions/60790994/webusb-unable-to-claim-interface-error
+
 
 
