@@ -126,6 +126,7 @@ Comentando las partes que dan errores, vemos que el comando anterior funciona. N
 
 ### Pendiente de leer
 
+https://stackoverflow.com/questions/56660333/webusb-will-not-connect-because-another-device-is-using-the-same-interface
 https://stackoverflow.com/questions/60790994/webusb-unable-to-claim-interface-error
 
 
