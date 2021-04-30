@@ -76,3 +76,52 @@ Tengo que aprender más sobre la función claim, y sobre el USB. Todos los detal
 ```
 lsusb -v -d 0403:6010
 ```
+
+Voy a ir despejando dudas. Empezamos por la configuración. Aquí se explica en qué consiste: https://www.beyondlogic.org/usbnutshell/usb5.shtml#ConfigurationDescriptors
+
+Indican que típicamente los dispositivos USB tendrán sólo 1 configuración. Pueden tener varias, y en ese caso el software debe serleccionar una. Es la misión de device.selectConfiguration(). El valor a pasar como índice a la llemada `selectConfiguration` está dado por el campo `bConfigurationValue` de esa configuración. El número de total de configuración está en el campo `bNumConfigurations` del descriptor del dispositivo. Todos estos valores se pueden ver con el comando: `lsusb -v -d 0403:6010`
+
+```
+Device Descriptor:
+  bLength                18
+  bDescriptorType         1
+  bcdUSB               2.00
+  bDeviceClass            0 
+  bDeviceSubClass         0 
+  bDeviceProtocol         0 
+  bMaxPacketSize0        64
+  idVendor           0x0403 Future Technology Devices International, Ltd
+  idProduct          0x6010 FT2232C/D/H Dual UART/FIFO IC
+  bcdDevice            7.00
+  iManufacturer           1 Mareldem
+  iProduct                2 Alhambra II v1.0 - P01-004
+  iSerial                 0 
+  bNumConfigurations      1
+```
+
+Vemos que el **número de configuraciones** del FTDI es **1**. 
+
+En su **descriptor de configuración** vemos esto:
+
+```
+Configuration Descriptor:
+    bLength                 9
+    bDescriptorType         2
+    wTotalLength       0x0037
+    bNumInterfaces          2
+    bConfigurationValue     1
+    iConfiguration          0 
+    bmAttributes         0x80
+      (Bus Powered)
+    MaxPower              500mA
+```
+
+El campo **bConfigurationValue** es **1**. POR TANTO: la llamada válida para la selección de la configuración es:
+
+```
+await device.selectConfiguration(1);
+```
+
+Comentando las partes que dan errores, vemos que el comando anterior funciona. No soluciona el bug actual, pero al menos esa parte la tengo clara
+
+
