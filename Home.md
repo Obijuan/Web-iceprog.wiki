@@ -127,6 +127,26 @@ Comentando las partes que dan errores, vemos que el comando anterior funciona. N
 
 SIIIII!!!!! Ya está solucionado!!!!
 
+Efectivamente el driver del USB está siendo usado por otro y por eso sale el error. Al conectar la Alhambra se carga automáticamente el driver del FTDI del kernel. Lo podemos ver con este comando:
+
+```
+$ lsmod | grep sio
+ftdi_sio               61440  0
+usbserial              53248  1 ftdi_sio
+```
+
+El ftdi_sio usa el usbserial, y este es el que tiene cogido el USB. Lo que hacemos es eliminar el ftdi_sio con este comando (y automáticamente se elimina el usbserial porque no se está usando)
+
+```
+sudo modprobe -r ftdi_sio
+```
+
+Ahora ya sí nos funciona el device.claimInterface(0). Esto en realidad es un bug... porque el ftdi-sio no debe usar el interfaz 0...  
+Ya veremos cómo lo solucionamos, pero de momento podemos seguir avanzando! ¡Vamos!
+
+
+
+
 ### Pendiente de leer
 
 https://stackoverflow.com/questions/56660333/webusb-will-not-connect-because-another-device-is-using-the-same-interface
