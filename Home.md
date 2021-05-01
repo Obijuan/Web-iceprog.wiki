@@ -291,3 +291,12 @@ test-01.js:403 FLASH: Reset. STOP!
 test-01.js:470 ------>OK !!!!! -------
 ```
 
+¡¡Ya he conseguido leer el identificador del chip de la Flash!!!!! uuueeeeeee
+
+```
+flash ID:  0xef 0x40 0x16 0x0
+```
+Y es el correcto!! 😀️
+
+
+
