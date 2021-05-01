@@ -44,7 +44,7 @@ Las siguientes funciones a implementar son:
   * ftdi_usb_purge_tx_buffer
 
 
-## Jueves, 30-Abril-2021 
+## Viernes, 30-Abril-2021 
 
 ¡Ya he conseguido leer el primer valor de FTDI!!. Estoy probando la función ftdi_get_latency_timer(). Hay que implementarla con un controlTransferIn... Me ha devuelto un status de ok, y un valor 16 en el buffer!!!!!  ¡¡Estamos leyendo!!! 😀️
 
@@ -158,5 +158,136 @@ Chipid: -5a0f082f
 De momento lo dejo y sigo avanzando por otro lado a ver si descubro algo....
 
 
+## Sábado, 1-Mayo-2021 
 
+Estoy implementando las funciones de bajo nivel para acceder a la Flash.... ¡Y ya se enciende el LED de configuración de la Alhambra! Es la primera confirmación de que el bajo nivel está funcionando: transmisión por USB y acceso a la Flash a través del SPI!! Es un gran hito!!! ¡¡vamooooossss!!
+
+Voy a poner aquí las trazas de la salida en la consola de lo que llevo hasta ahora, para verificar en el futuro:
+
+```
+Connect to USB
+test-01.js:440 Configuration value: 1
+test-01.js:62 Reset: ok
+test-01.js:76 Purge RX: ok
+test-01.js:90 Purge TX: ok
+test-01.js:111 Get Latency: ok -> Bytes: 1, Value: 1
+test-01.js:229 Latency: 1
+test-01.js:130 Set Latency: ok
+test-01.js:147 Set Bitmode: ok -> Written: 2ff
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 8b
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 86
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 0
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 0
+test-01.js:247 MPSSE: INIT: OK!
+test-01.js:174 Read: ok -> Bytes: 2, Value: 0
+test-01.js:180 a: 0
+test-01.js:192 Read: ok -> Bytes: 2, Value: 0
+test-01.js:198 b: 0
+test-01.js:208 Chipid: -5a0f082f
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 81
+test-01.js:253 queue length: 0
+test-01.js:272 TransferIn: ok -> Bytes: 3
+test-01.js:283 QUEUE: [ 0x32 0x60 0x3c ]
+test-01.js:288 MPSSE: recv_byte. Read: 32, Buffer size: 2
+test-01.js:300 MPSSE: readb_low(): 0x32
+test-01.js:340 MPSSE: get_cdone(): false
+test-01.js:453 Cdone: low
+test-01.js:371 FLASH: release_reset() START!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 80
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 90
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 93
+test-01.js:310 MPSSE: set_gpio: 90, Dir: 93
+test-01.js:361 MPSEE: set_cs_creset: cs_b: 1, creset_b: 1
+test-01.js:374 FLASH: release_reset() STOP!
+test-01.js:461 ---> TEST MODE
+test-01.js:462 reset..
+test-01.js:380 FLASH: chip_deselect() START!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 80
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 10
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 93
+test-01.js:310 MPSSE: set_gpio: 10, Dir: 93
+test-01.js:361 MPSEE: set_cs_creset: cs_b: 1, creset_b: 0
+test-01.js:382 FLASH: chip_deselect() STOP!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 81
+test-01.js:253 queue length: 2
+test-01.js:265 MPSSE: recv_byte. Byte in buffer: 60
+test-01.js:300 MPSSE: readb_low(): 0x60
+test-01.js:340 MPSSE: get_cdone(): false
+test-01.js:467 cdone: low
+test-01.js:396 FLASH: Reset. START!
+test-01.js:389 FLASH: chip_select() START!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 80
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 0
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 93
+test-01.js:310 MPSSE: set_gpio: 0, Dir: 93
+test-01.js:361 MPSEE: set_cs_creset: cs_b: 0, creset_b: 0
+test-01.js:391 FLASH: chip_select() STOP!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 33
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 7
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: ff
+test-01.js:253 queue length: 1
+test-01.js:265 MPSSE: recv_byte. Byte in buffer: 3c
+test-01.js:326 MPSSE: xfer_spi_bits. Received: 0x3c
+test-01.js:380 FLASH: chip_deselect() START!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 80
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 10
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 93
+test-01.js:310 MPSSE: set_gpio: 10, Dir: 93
+test-01.js:361 MPSEE: set_cs_creset: cs_b: 1, creset_b: 0
+test-01.js:382 FLASH: chip_deselect() STOP!
+test-01.js:389 FLASH: chip_select() START!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 80
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 0
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 93
+test-01.js:310 MPSSE: set_gpio: 0, Dir: 93
+test-01.js:361 MPSEE: set_cs_creset: cs_b: 0, creset_b: 0
+test-01.js:391 FLASH: chip_select() STOP!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 33
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 1
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: ff
+test-01.js:253 queue length: 0
+test-01.js:272 TransferIn: ok -> Bytes: 5
+test-01.js:283 QUEUE: [ 0x32 0x60 0x3c 0xff 0xff ]
+test-01.js:288 MPSSE: recv_byte. Read: 32, Buffer size: 4
+test-01.js:326 MPSSE: xfer_spi_bits. Received: 0x32
+test-01.js:380 FLASH: chip_deselect() START!
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 80
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 10
+test-01.js:218 MPSSE: Send_byte: ok
+test-01.js:219   -> Written: 1, Value: 93
+test-01.js:310 MPSSE: set_gpio: 10, Dir: 93
+test-01.js:361 MPSEE: set_cs_creset: cs_b: 1, creset_b: 0
+test-01.js:382 FLASH: chip_deselect() STOP!
+test-01.js:403 FLASH: Reset. STOP!
+test-01.js:470 ------>OK !!!!! -------
+```
 
