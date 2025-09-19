@@ -487,3 +487,6 @@ Tengo que revisar este proyecto, porque permite utilizar el openFPGAloader sin u
 
 https://github.com/sylefeb/openFPGALoader-online
 
+Este artículo lo tengo que leer, aunque no usan el openfpgaloader: https://learn.lushaylabs.com/bitstream-to-fpga/
+
+
