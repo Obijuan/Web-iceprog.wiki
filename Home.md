@@ -393,4 +393,14 @@ Este es el pantallazo inicial:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-01-web-ini.png)  
 
+Realizamos las siguientes selecciones:
+
+1. Placa: **ice40_generic**
+2. Flash: **Activado**
+3. Verify After write: **Activado**
+4. Fichero con el bitstream: **test7.bin**
+5. Apretar el botón de **Program FPGA**
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-01-web-prog.png)  
+
 
