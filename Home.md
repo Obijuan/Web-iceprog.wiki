@@ -316,4 +316,23 @@ https://ofl.trabucayre.com/
 
 Lo primero que voy a hacer es poner en marcha el openfpgaloader en local, para asegurarme que puedo descargar bitstreams en la Alhambra. Normalmente he usado iceprog, así que primero me quiero familiarizar con openfpgaloader
 
+Esta es la versión que tengo instalada de apio:
+
+```bash
+obijuan@JANEL:~$ apio --version
+apio, version 0.9.5
+obijuan@JANEL:~$
+```
+
+El **openFPGALoader** está disponible a través de `apio raw`:
+
+```bash
+obijuan@JANEL:~$ apio raw "openFPGALoader -V"
+openFPGALoader v0.12.1
+obijuan@JANEL:~$
+```
+
+Lo primer que voy a buscar es un par de bitstreams de pruebas, que los generaré con Icestudio. Voy a encender dos leds diferentes
+
+
 
