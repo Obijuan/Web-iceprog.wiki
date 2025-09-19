@@ -298,5 +298,22 @@ flash ID:  0xef 0x40 0x16 0x0
 ```
 Y es el correcto!! 😀️
 
+## Viernes, 19-Sep-2025
+
+Varios años después voy a continuar con este proyecto porque ya parece mucho más accesible. Este proyecto cayó en el olvido por falta de tiempo, y también porque no tenía muy claro si iba a llegar a buen puerto. Era mucho trabajo implementar toda la libftdi y el iceprog. Además cuando me encontré con el problema de tener que desinstalar el módulo del kernel del puerto serie para hacerlo funciona... ummm ya no era posible usarlo en los ordenadores de la Escuela (Sí en casa, pero ya tienes que tener privilegios de root)
+
+Ese problema persiste... pero al parece también funciona desde el navegador en el móvil... sería increible
+
+Así que voy a intentar ponerlo en marcha y dejar en este log los experimentos
+
+Este es el proyecto
+
+https://github.com/trabucayre/openFPGALoader_webUSB
+
+Y esta es una web de prueba:
+
+https://ofl.trabucayre.com/ 
+
+Lo primero que voy a hacer es poner en marcha el openfpgaloader en local, para asegurarme que puedo descargar bitstreams en la Alhambra. Normalmente he usado iceprog, así que primero me quiero familiarizar con openfpgaloader
 
 
