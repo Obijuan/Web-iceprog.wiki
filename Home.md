@@ -481,4 +481,4 @@ Lo he probado con el móvil... y ¡Ocurre lo mismo!. Las buenas noticias son que
 
 Si en el estado ese raro que se queda desconectamos y volvemos a conectar, sí que parece el bitstream arranca!
 
-
+Confirme que efectivamente el bitstream sí que se graba en la flash. El problema ahora es que al desconectar el cable usb para hacer el reseteo de la placa el usb se queda en un estado raro... Hay que recargar la página, volver a poner las opciones, conectarse de nuevo y descargar
