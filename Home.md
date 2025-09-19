@@ -460,3 +460,15 @@ Error: Atomics.wait cannot be called in this context
 
 ¡Qué rabia!!! Además la FPGA se queda en un estado raro. Ni siquiera se puede resetear!!
 
+Si se aprieta de nuevo el botón, el proceso se repite, pero con el mismo resultado.
+Lo que falta por hacer es que aparezca el mensaje: `Wait for CDONE DONE`
+
+En vez de eso aparece el mensaje de error:
+
+```
+Error: Atomics.wait cannot be called in this context
+```
+
+Joder... qué putada... justo al final... Voy a buscar información a ver si descubro algo...
+
+
