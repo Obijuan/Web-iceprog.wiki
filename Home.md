@@ -416,5 +416,12 @@ Uncaught (in promise) ReferenceError: cmd is not defined
     at HTMLButtonElement.<anonymous> (main.js:289:4)
 (anonymous) @ main.js:289Understand this error
 ```
+Voy a probar la otra opción. Si consigo que funcione luego mira a ver dónde está el error del javascript. Con la opción manual hay que hacer las siguientes selecciones:
+
+1. Línea de comandos: **-b ice40_generic**
+2. Bitstream: **test07.bin**
+3. Apretar el botón de **Program FPGA**
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-04-web-manual-prog.png)  
 
 
