@@ -401,6 +401,20 @@ Realizamos las siguientes selecciones:
 4. Fichero con el bitstream: **test7.bin**
 5. Apretar el botón de **Program FPGA**
 
-![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-01-web-prog.png)  
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-02-web-prog.png)
+
+NO OCURRE NADA
+
+Mirando la consola del Chrome, veo que aparece un error:  
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-03-web-error.png)  
+
+Este es el error:
+
+```
+Uncaught (in promise) ReferenceError: cmd is not defined
+    at HTMLButtonElement.<anonymous> (main.js:289:4)
+(anonymous) @ main.js:289Understand this error
+```
 
 
