@@ -342,7 +342,7 @@ apio raw "openFPGALoader -b ice40_generic -f test0.bin
 
 Esto es lo que sucede al realizar la grabación:
 
-```bash
+```
 obijuan@JANEL:~/Develop/Web-iceprog/wiki/openfpgaloader-tests$ apio raw "openFPGALoader -b ice40_generic -f test0.bin"
 empty
 write to flash
