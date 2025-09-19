@@ -334,5 +334,38 @@ obijuan@JANEL:~$
 
 Lo primer que voy a buscar es un par de bitstreams de pruebas, que los generaré con Icestudio. Voy a encender dos leds diferentes
 
+Ya tengo los parámetros. Para cargar uno de los bitstream hay que usar este comando:
+
+```bash
+apio raw "openFPGALoader -b ice40_generic -f test0.bin
+```
+
+Esto es lo que sucede al realizar la grabación:
+
+```bash
+obijuan@JANEL:~/Develop/Web-iceprog/wiki/openfpgaloader-tests$ apio raw "openFPGALoader -b ice40_generic -f test0.bin"
+empty
+write to flash
+Can't read iSerialNumber field from FTDI: considered as empty string
+Jtag frequency : requested 6.00MHz   -> real 6.00MHz  
+Parse file DONE
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+00
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+00000000 00000000 00000000 00
+start addr: 00000000, end_addr: 00030000
+Erasing: [==================================================] 100.00%
+Done
+Writing: [==================================================] 100.00%
+Done
+Wait for CDONE DONE
+obijuan@JANEL:~/Develop/Web-iceprog/wiki/openfpgaloader-tests$
+```
+
+¡Es muy rápido!
+
+Ahora llega la prueba de fuego... voy a probar desde el navegador...
 
 
