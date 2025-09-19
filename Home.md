@@ -475,3 +475,5 @@ En la consola del chrome sale esto:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-07-web-prog-error-console.png)
 
+La versión de chrome que tengo es: Version 140.0.7339.185 (Official Build) (64-bit)
+
