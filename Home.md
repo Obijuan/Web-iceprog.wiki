@@ -471,4 +471,7 @@ Error: Atomics.wait cannot be called in this context
 
 Joder... qué putada... justo al final... Voy a buscar información a ver si descubro algo...
 
+En la consola del chrome sale esto:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-07-web-prog-error-console.png)
 
