@@ -477,3 +477,8 @@ En la consola del chrome sale esto:
 
 La versión de chrome que tengo es: Version 140.0.7339.185 (Official Build) (64-bit)
 
+Lo he probado con el móvil... y ¡Ocurre lo mismo!. Las buenas noticias son que desde el chrome del móvil se conecta!!! Las malas noticias es que sale exactamente el mismo error....
+
+Si en el estado ese raro que se queda desconectamos y volvemos a conectar, sí que parece el bitstream arranca!
+
+
