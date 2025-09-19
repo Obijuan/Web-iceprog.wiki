@@ -431,4 +431,32 @@ Ahora sí hace algo. Aparece otra ventana para seleccionar el USB
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-05-web-select-usb.png)  
 
+Empieza a hacer cosas... y casi casi llega hasta el final... PERO en el último momento ¡Sale un error!
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-06-web-prog-error.png)  
+
+Esto es todo lo que aparece en el log del html:
+
+```
+openFPGALoader -b ice40_generic test7.bin
+empty
+Can't read iSerialNumber field from FTDI: considered as empty string
+Jtag frequency : requested 6.00MHz    -> real 6.00MHz   
+Parse file DONE
+JEDEC ID: 0xef4016
+Detected: Winbond W25Q32 64 sectors size: 32Mb
+00000000 00000000 00000000 00
+start addr: 00000000, end_addr: 00030000
+Erasing: [==================================================] 100.00%
+
+Done
+Writing: [===========                                       ] 21.41%
+Writing: [================================================= ] 97.21%
+Writing: [==================================================] 100.00%
+
+Done
+Error: Atomics.wait cannot be called in this context
+```
+
+¡Qué rabia!!! Además la FPGA se queda en un estado raro. Ni siquiera se puede resetear!!
 
