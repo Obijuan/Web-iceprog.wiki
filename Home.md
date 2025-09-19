@@ -424,4 +424,11 @@ Voy a probar la otra opción. Si consigo que funcione luego mira a ver dónde es
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-04-web-manual-prog.png)  
 
+Ahora sí hace algo. Aparece otra ventana para seleccionar el USB
+
+1. Seleccionamos la placa Alhambra-II
+2. Apretar el botón de Connect
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-05-web-select-usb.png)  
+
 
