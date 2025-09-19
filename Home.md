@@ -368,4 +368,29 @@ obijuan@JANEL:~/Develop/Web-iceprog/wiki/openfpgaloader-tests$
 
 Ahora llega la prueba de fuego... voy a probar desde el navegador...
 
+Lo primero es conectar la Alhambra y comprobar que funciona
+Al conectarse se carga automáticamente el módulo del kernel: ftdi_sio
+Lo comprobamos:
+
+```bash
+obijuan@JANEL:~$ lsmod | grep ftdi*
+ftdi_sio               69632  0
+usbserial              69632  1 ftdi_sio
+obijuan@JANEL:~$ 
+```
+
+Ahora lo descargamos y comprobamos que efectivamente no está cargado:
+
+```bash
+obijuan@JANEL:~$ sudo modprobe -r ftdi_sio
+obijuan@JANEL:~$ lsmod | grep ftdi*
+obijuan@JANEL:~$ 
+```
+
+Ahora arrancamos Chrome y nos metemos en la web: https://ofl.trabucayre.com/
+
+Este es el pantallazo inicial:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-01-web-ini.png)  
+
 
