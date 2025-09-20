@@ -585,4 +585,11 @@ Primero copio el directorio html al repo de este proyecto (Web-iceprog), y lo vu
 OK! funciona. Ahora está todo más acotado...
 Comenzamos la simplificación...
 
+Listo! Ya la tengo. La manera de trabajar ahora es:
 
+1. Seleccionar el fichero con el Bitstream (Esto todavía no lo he simplificado)
+2. Apretar el botón de **Program**
+
+Se abre el bitstream y se comienza a grabar en la FPGA. Este es el resultado, con el error que sale al final de la grabación
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-09-local-simplific.png)  
