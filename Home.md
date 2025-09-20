@@ -566,4 +566,8 @@ Me conecto desde chrome: https://localhost:4443/  pero sale un mensaje de proble
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-08-local-error.png)  
 
+Leyendo más abajo dice cómo crear un auto-certificado. Voy a seguir los pasos...ok.. no valen porque son para otro servidor...
+
+
+
 
