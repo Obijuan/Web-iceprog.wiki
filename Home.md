@@ -542,4 +542,23 @@ obijuan@JANEL:~/Develop/openFPGALoader_webUSB$
 ```
 ✅OK
 
+Ha hecho un huevo de cosas... pero parece que lo importante lo ha instalado en el directorio html
 
+Instalación de más dependencias:
+
+```bash
+sudo apt install python3-cryptography
+```
+
+Lanzar el servidor:
+
+```bash
+obijuan@JANEL:~/Develop/openFPGALoader_webUSB$ cd html/
+obijuan@JANEL:~/Develop/openFPGALoader_webUSB/html$ ./run.py 
+/home/obijuan/Develop/openFPGALoader_webUSB/html/./run.py:39: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  datetime.datetime.utcnow()
+/home/obijuan/Develop/openFPGALoader_webUSB/html/./run.py:41: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  datetime.datetime.utcnow() + datetime.timedelta(days=365)
+Server running on https://localhost:4443
+Serving files from: /home/obijuan/Develop/openFPGALoader_webUSB/html
+```
