@@ -580,6 +580,8 @@ Pasamos al siguiente hito del roadmap...
 
 ### Punto 2: Simplificar la web
 
+Primero copio el directorio html al repo de este proyecto (Web-iceprog), y lo vuelvo a ejecutar para comprobar que todo vaya bien
+
 
 
 
