@@ -489,4 +489,42 @@ https://github.com/sylefeb/openFPGALoader-online
 
 Este artículo lo tengo que leer, aunque no usan el openfpgaloader: https://learn.lushaylabs.com/bitstream-to-fpga/
 
+## Sábado, 20-Sep-2025
+
+El roadmpa que voy a seguir es el siguiente:
+
+1. Poner en marcha el proyecto desde 0 en local.  La idea es familiarizarme con todo un poco
+2. Simplificar la página... Dejar sólo la infor importante. Dejar sólo un botón con todos los parámetros ya cableados para la Alhambra-II. Así las pruebas son más rápidas...
+3. Comprobar si funciona igual que antes, o se ha solucionado el problema. Lo normal es que estemos en el mismo estado
+4. Poner en marcha esto: https://github.com/sylefeb/openFPGALoader-online... a ver si así no da el error...
+
+### Punto 1: Puesta en marcha en local
+
+Me conecto a la web del repositorio y sigo las instrucciones:  https://github.com/trabucayre/openFPGALoader_webUSB
+
+Instalamos las dependencias:
+
+```
+sudo apt install git cmake python3 python3-certifi xz-utils ccache libtool pkg-config
+```
+
+✅OK
+
+
+Clonamos el repositorio:
+
+```
+git clone --recursive https://github.com/trabucayre/openFPGALoader_webUSB
+```
+
+Ejecución:
+```
+obijuan@JANEL:~/Develop$ git clone --recursive https://github.com/trabucayre/openFPGALoader_webUSB
+Cloning into 'openFPGALoader_webUSB'...
+[...]
+obijuan@JANEL:~/Develop$
+```
+✅OK
+
+
 
