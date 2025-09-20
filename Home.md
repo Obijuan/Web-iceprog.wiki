@@ -562,3 +562,8 @@ obijuan@JANEL:~/Develop/openFPGALoader_webUSB/html$ ./run.py
 Server running on https://localhost:4443
 Serving files from: /home/obijuan/Develop/openFPGALoader_webUSB/html
 ```
+Me conecto desde chrome: https://localhost:4443/  pero sale un mensaje de problemas de seguridad:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-08-local-error.png)  
+
+
