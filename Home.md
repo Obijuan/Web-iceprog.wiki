@@ -570,6 +570,16 @@ Leyendo más abajo dice cómo crear un auto-certificado. Voy a seguir los pasos.
 
 OK... hay que instalar el certificado en Chrome. Este certificado está en html/server.crt. Re-arrancamos Chrome y volvemos a ejecutar "run.py". Ahora ya sí que aparece la web sin ningún error de seguridad
 
+OK... como era de esperar ocurre lo mismo. El bitstream se graba, pero se queda congelado al final. Sigue saliendo el mismo error:
+
+```
+Error: Atomics.wait cannot be called in this context
+```
+
+Pasamos al siguiente hito del roadmap...
+
+### Punto 2: Simplificar la web
+
 
 
 
