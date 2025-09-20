@@ -518,7 +518,7 @@ git clone --recursive https://github.com/trabucayre/openFPGALoader_webUSB
 ```
 
 Ejecución:
-```
+```bash
 obijuan@JANEL:~/Develop$ git clone --recursive https://github.com/trabucayre/openFPGALoader_webUSB
 Cloning into 'openFPGALoader_webUSB'...
 [...]
@@ -526,5 +526,20 @@ obijuan@JANEL:~/Develop$
 ```
 ✅OK
 
+Construimos el proyecto:
+
+```bash
+obijuan@JANEL:~/Develop$ cd openFPGALoader_webUSB/
+obijuan@JANEL:~/Develop/openFPGALoader_webUSB$ ./build.sh 
+Resolving SDK version '3.1.51' to 'sdk-releases-4f416d92fbff66ce79901cfc8263768f1b25dd3e-64bit'
+[...]
+npm notice integrity: sha512-91BjWUQXUb6bb[...]BFKOamX3RMPgg==
+npm notice total files: 6
+npm notice
+yowasp-openfpgaloader-1.0.0-1.79.tgz
+~/Develop/openFPGALoader_webUSB
+obijuan@JANEL:~/Develop/openFPGALoader_webUSB$
+```
+✅OK
 
 
