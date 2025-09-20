@@ -593,3 +593,15 @@ Listo! Ya la tengo. La manera de trabajar ahora es:
 Se abre el bitstream y se comienza a grabar en la FPGA. Este es el resultado, con el error que sale al final de la grabación
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/openfpgaloader-tests/images/openfpgaloader-09-local-simplific.png)  
+
+### Punto 3: Comprobación
+
+Sólo se ha comprobado desde el portátil (no desde el móvil). Se graba el bitstream, pero se produce el mismo error de antes al terminar (y la placa queda en un estado raro)
+
+### Punto 4: Probar proyecto alternativo
+
+Es el momento de leer la documentación de este proyecto:
+
+https://github.com/sylefeb/openFPGALoader-online
+
+
