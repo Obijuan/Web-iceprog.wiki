@@ -600,8 +600,17 @@ Sólo se ha comprobado desde el portátil (no desde el móvil). Se graba el bits
 
 ### Punto 4: Probar proyecto alternativo
 
-Es el momento de leer la documentación de este proyecto:
+Al hacer una búsqueda en google con el error que sale:
+
+```
+Error: Atomics.wait cannot be called in this context
+```
+Aparecen cosas que lo relacionan con los threads
+
+En la documentación de este proyecto justo indican que el openFPGAloader depende de libusb que usa cosas de threads, y por ello compilan openFPGAloder sin el soporte de threads
 
 https://github.com/sylefeb/openFPGALoader-online
+
+Podría ser la solución...
 
 
