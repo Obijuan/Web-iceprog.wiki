@@ -568,6 +568,8 @@ Me conecto desde chrome: https://localhost:4443/  pero sale un mensaje de proble
 
 Leyendo más abajo dice cómo crear un auto-certificado. Voy a seguir los pasos...ok.. no valen porque son para otro servidor...
 
+OK... hay que instalar el certificado en Chrome. Este certificado está en html/server.crt. Re-arrancamos Chrome y volvemos a ejecutar "run.py". Ahora ya sí que aparece la web sin ningún error de seguridad
+
 
 
 
