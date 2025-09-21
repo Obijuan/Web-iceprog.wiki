@@ -669,3 +669,6 @@ ummm me salen exactamente iguales en tamaño, tanto los bundle.js como los .wasm
 
 Aplico el diff y joder...  SON IGUALES!! Está claro que algo NO HE HECHO BIEN!!! Así que voy a volver a compilar desde cero....
 
+Al compilar desde cero con el nuevo ./build.sh salen errores... Tengo errores en el build.sh. Creo que son debidos a los comentarios que he puesto en mitad de un comando. Los quito y vuelvo a probar...
+
+
