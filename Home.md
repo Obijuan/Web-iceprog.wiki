@@ -802,3 +802,6 @@ Resumiendo lo que ha pasado:
 * OpenFPGALoader-webusb: Funciona con la Alhambra (y desde el movil). Se carga muy rápido, pero sale el error y la placa se queda en un estado chungo (y hay que desconectar...)
 
 Respecto a la última vez, se ha avanzado... la cosa no va mal... pero todavía hay muchas cosas que pulir hasta poder utilizarlo con usuario finales
+
+Lo que saco en claro es que desde el webusb ya se pueden grabar bitstreams. Esto ya es posible. Pero sigo con la cosa de que sería genial tenerlo directamente en javascript, para hacer aplicaciones web que puedan volcar la flash, grabarla, etc... En linux tenemos el problemas de los módulos linux, pero de momento se puede convivir con ellos (porque desde el móvil parece que funcionaría)...
+
