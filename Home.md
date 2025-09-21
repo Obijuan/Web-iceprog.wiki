@@ -665,4 +665,7 @@ Han salido algunos errores, pero se han generado los ficheros `bundle.js` y `ope
 
 Voy a cambiar el nombre de los ficheros originales (que funcionan, pero con el error de Atomic.wait) para compararlos
 
+ummm me salen exactamente iguales en tamaño, tanto los bundle.js como los .wasm.... algo no me cuadra... Igual borro el directorio completo y lo clono desde cero, pero cambiando el fichero build.sh....
+
+Aplico el diff y joder...  SON IGUALES!! Está claro que algo NO HE HECHO BIEN!!! Así que voy a volver a compilar desde cero....
 
