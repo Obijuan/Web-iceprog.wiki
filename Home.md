@@ -647,3 +647,6 @@ Voy a mirar los flags de compilación para cada una de ellas
                 -DCMAKE_EXE_LINKER_FLAGS="-O2 -no-pthread -lembind ${EMCC_FLAGS}" \
 
 He hecho un mix de los EMCC_FLAGS de ambos proyectos... veremos a ver...
+
+Vamos a compilar... a ver qué pasa...
+
