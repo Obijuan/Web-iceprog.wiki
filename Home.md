@@ -727,4 +727,27 @@ obijuan@JANEL:~/Develop$
 Tal vez tenga que ver con las versiones clonadas...
 Seguimos....
 
+```bash
+obijuan@JANEL:~/Develop/openFPGALoader-online$ ./build-no-pthread.sh 
++ python -m certifi
++ export SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
++ git log -1 --format=%ct
++ export SOURCE_DATE_EPOCH=1741882496
++ dirname ./build-no-pthread.sh
++ cd .
++ EMSDK_VERSION=3.1.51
++ ./emsdk/emsdk install 3.1.51
+Resolving SDK version '3.1.51' to 'sdk-releases-4f416d92fbff66ce79901cfc8263768f1b25dd3e-64bit'
+Installing SDK 'sdk-releases-4f416d92fbff66ce79901cfc8263768f1b25dd3e-64bit'..
+Installing tool 'node-20.18.0-64bit'..
+[...]
+/usr/bin/cmake -E cmake_progress_start /home/obijuan/Develop/openFPGALoader-online/openFPGALoader-build/CMakeFiles 0
+make: Leaving directory '/home/obijuan/Develop/openFPGALoader-online/openFPGALoader-build'
++ cp openFPGALoader-build/openFPGALoader.js test_ice40/
++ cp openFPGALoader-build/openFPGALoader.wasm test_ice40/
++ cp openFPGALoader-build/openFPGALoader.js test_ulx3s/
++ cp openFPGALoader-build/openFPGALoader.wasm test_ulx3s/
+obijuan@JANEL:~/Develop/openFPGALoader-online$
+```
 
+ok... compilar, ha compilado...
