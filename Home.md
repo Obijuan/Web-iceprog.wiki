@@ -805,3 +805,9 @@ Respecto a la última vez, se ha avanzado... la cosa no va mal... pero todavía 
 
 Lo que saco en claro es que desde el webusb ya se pueden grabar bitstreams. Esto ya es posible. Pero sigo con la cosa de que sería genial tenerlo directamente en javascript, para hacer aplicaciones web que puedan volcar la flash, grabarla, etc... En linux tenemos el problemas de los módulos linux, pero de momento se puede convivir con ellos (porque desde el móvil parece que funcionaría)...
 
+Propongo un roadmap como si siguiente:
+
+* Clonar el openFPGAloader
+* Ponerlo en marcha con el VSCode, para poder ejecutar instrucciones paso a paso
+* Grabar un bitstream paso a paso, para entender bien la arquitectura del openFPGALoader
+* Implementar esa arquitectura, paso a paso y poco a poco en Javascript, a través de webusb
