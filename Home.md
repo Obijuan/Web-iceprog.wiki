@@ -614,3 +614,11 @@ https://github.com/sylefeb/openFPGALoader-online
 Podría ser la solución...
 
 Analizando el código veo que compila lo mismo que el openFPGALoder-webusb, pero añadiendo flags para indicar que NO se usen los pthreads... Como el proyecto original me ha compilado bien, tal vez lo pueda re-compilar pero con estos flags
+
+## Domingo, 21-sep-2025
+
+### Punto 4: Probar proyecto alternativo
+
+Voy a seguir primero el segundo enfoque: recompilar el openFPGALoader-webusb sin threads!
+
+
