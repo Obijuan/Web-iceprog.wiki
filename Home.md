@@ -650,3 +650,8 @@ He hecho un mix de los EMCC_FLAGS de ambos proyectos... veremos a ver...
 
 Vamos a compilar... a ver qué pasa...
 
+```bash
+obijuan@JANEL:~/Develop/openFPGALoader_webUSB$ ./build.sh 
+Resolving SDK version '3.1.51' to 'sdk-releases-4f416d92fbff66ce79901cfc8263768f1b25dd3e-64bit'
+[...]
+```
