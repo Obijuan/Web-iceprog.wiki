@@ -777,4 +777,28 @@ Lo he repetido y efectivamente, ha funcionado, pero super lento!!!! joder!!!!
 
 Voy a intentar recompilar usando el script del otro proyecto, para generar unos ficheros que pueda usar directamente en el otro proyecto a ver qué pasa.... no tengo muchas esperanzas, pero lo tengo que probar....
 
+```bash
+obijuan@JANEL:~/Develop/openFPGALoader-online$ ./build.sh 
+Resolving SDK version '3.1.51' to 'sdk-releases-4f416d92fbff66ce79901cfc8263768f1b25dd3e-64bit'
+[...]
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/obijuan/.npm/_logs/2025-09-21T11_05_29_514Z-debug-0.log
+~/Develop/openFPGALoader-online
+cp: cannot stat 'npmjs/gen/bundle.js': No such file or directory
+cp: cannot stat 'npmjs/gen/openFPGALoader.wasm': No such file or directory
+mkdir: cannot create directory ‘html/spiOverJtag’: No such file or directory
+cp: target 'html/spiOverJtag': No such file or directory
+cp: target 'html/spiOverJtag': No such file or directory
+obijuan@JANEL:~/Develop/openFPGALoader-online$
+```
 
+Da un error al compilar OpenFPGALoader...
+
+No saco nada en claro...
+Resumiendo lo que ha pasado:
+
+* OpenFPGAloader-online: Funciona con la icebreaker, pero va muy muy muy lento al cargar!!!!
+* OpenFPGALoader-webusb: Funciona con la Alhambra (y desde el movil). Se carga muy rápido, pero sale el error y la placa se queda en un estado chungo (y hay que desconectar...)
+
+Respecto a la última vez, se ha avanzado... la cosa no va mal... pero todavía hay muchas cosas que pulir hasta poder utilizarlo con usuario finales
