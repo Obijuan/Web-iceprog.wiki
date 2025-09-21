@@ -811,3 +811,5 @@ Propongo un roadmap como si siguiente:
 * Ponerlo en marcha con el VSCode, para poder ejecutar instrucciones paso a paso
 * Grabar un bitstream paso a paso, para entender bien la arquitectura del openFPGALoader
 * Implementar esa arquitectura, paso a paso y poco a poco en Javascript, a través de webusb
+
+He pensado, que antes de eso, voy a hacer aplicaciones web sencillas de acceso a la flash. Lo primero es leer el identificador de la flash, y luego leer posiciones aisladas, mediante interfaz web. Luego hago grabaciones de bytes aislados, o de las unidades mínimas que se puedan grabar... tengo que pensar sobre ello...
