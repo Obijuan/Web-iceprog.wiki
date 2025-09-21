@@ -671,4 +671,28 @@ Aplico el diff y joder...  SON IGUALES!! Está claro que algo NO HE HECHO BIEN!!
 
 Al compilar desde cero con el nuevo ./build.sh salen errores... Tengo errores en el build.sh. Creo que son debidos a los comentarios que he puesto en mitad de un comando. Los quito y vuelvo a probar...
 
+Sigue dando error... La zlib se compila correctamente
+El problema surge con la libusb....
+
+```bash
+In file included from ../../libusb-src/libusb/os/events_posix.c:40:
+/home/obijuan/Develop/openFPGALoader_webUSB/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/atomic.h:225:10: error: '__builtin_wasm_memory_atomic_notify' needs target feature atomics
+  225 |   return __builtin_wasm_memory_atomic_notify((int*)addr, count);
+      |          ^
+/home/obijuan/Develop/openFPGALoader_webUSB/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/atomic.h:201:10: error: '__builtin_wasm_memory_atomic_wait32' needs target feature atomics
+  201 |   return __builtin_wasm_memory_atomic_wait32((int32_t*)addr, expectedValue, maxWaitNanoseconds);
+      |          ^
+2 errors generated.
+make[1]: *** [Makefile:684: os/events_posix.lo] Error 1
+make[1]: *** Waiting for unfinished jobs....
+make[1]: Leaving directory '/home/obijuan/Develop/openFPGALoader_webUSB/libusb-build/libusb'
+make: *** [Makefile:491: install-recursive] Error 1
+make: Leaving directory '/home/obijuan/Develop/openFPGALoader_webUSB/libusb-build'
+emmake: error: 'make -C libusb-build install VERBOSE=1 -j8' failed (returned 2)
+```
+
+La cosa peta... por el tema este de los putos threads...
+Lo único que se me ocurre es compilar el proyecto openFPGALoader completo... para ver si la libusb se compila bien
+
+
 
