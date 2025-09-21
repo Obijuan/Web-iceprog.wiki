@@ -621,4 +621,29 @@ Analizando el código veo que compila lo mismo que el openFPGALoder-webusb, pero
 
 Voy a seguir primero el segundo enfoque: recompilar el openFPGALoader-webusb sin threads!
 
+borro todos las carpetas con sufijo -build
+Se construyen 4 herramientas: 
+* libusb
+* libftdi
+* zlib
+* openfpgaloader
+
+Voy a mirar los flags de compilación para cada una de ellas
+
+* Zlib
+  * Flags iniciales: -DCMAKE_C_FLAGS="-fexceptions -pthread"
+  * Cambiado a: -DCMAKE_C_FLAGS="-O2 -fexceptions -no-pthread"
+* Libusb:
+  * Flags iniciales: CFLAGS="-Os -pthread -fexceptions" \
+  * Cambiado a: CFLAGS="-O2 -fexceptions -DNO_PTHREAD -no-pthread -Wall" \
+  * Añadido: CPPFLAGS="-O2 -fexceptions -DNO_PTHREAD -no-pthread -Wall" \
+* Libftdi:
+  * Flags iniciales: -DCMAKE_C_FLAGS="-pthread -fexceptions" \
+  * Cambiado a: -DCMAKE_C_FLAGS="-O2 -fexceptions -no-pthread" \
+* OpenFPGALoader:
+  * Flags iniciales: -DCMAKE_CXX_FLAGS="-pthread -fexceptions" \
+                     -DCMAKE_EXE_LINKER_FLAGS="-lembind ${EMCC_FLAGS}" \
+  * Cambiado a: -DCMAKE_CXX_FLAGS="-fexceptions" \
+                -DCMAKE_EXE_LINKER_FLAGS="-O2 -no-pthread -lembind ${EMCC_FLAGS}" \
+
 
