@@ -708,3 +708,23 @@ make: Leaving directory '/home/obijuan/Develop/openFPGALoader_webUSB/libusb-buil
 emmake: error: 'make -C libusb-build install VERBOSE=1 -j8' failed (returned 2)
 ```
 
+Clone el proyecto:
+
+```bash
+obijuan@JANEL:~/Develop$ git clone --recursive https://github.com/sylefeb/openFPGALoader-online.git
+Cloning into 'openFPGALoader-online'...
+remote: Enumerating objects: 49, done.
+[...]
+Resolving deltas: 100% (5162/5162), done.
+Submodule path 'emsdk': checked out 'cbbb7f359a3f0a4bb9f5c59f82168353588bbb7a'
+Submodule path 'libftdi-src': checked out 'de9f01ece34d2fe6e842e0250a38f4b16eda2429'
+Submodule path 'libusb-src': checked out '7793a8437cc954054e54f9789c961c7c6e9cff7f'
+Submodule path 'openFPGALoader-src': checked out 'e53bfeefe36180d45674960a6f710d33e7cf1d06'
+Submodule path 'zlib-src': checked out 'ef24c4c7502169f016dcd2a26923dbaf3216748c'
+obijuan@JANEL:~/Develop$ 
+```
+
+Tal vez tenga que ver con las versiones clonadas...
+Seguimos....
+
+
