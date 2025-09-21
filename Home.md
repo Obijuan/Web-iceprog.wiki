@@ -751,3 +751,11 @@ obijuan@JANEL:~/Develop/openFPGALoader-online$
 ```
 
 ok... compilar, ha compilado...
+
+La web se ha lanzado correctamente (la del propio proyecto). Como el ejemplo es para la icebreaker, he conectado una icebreak... y HA FUNCIONADO! No sale el error... PERO va muy muy muy lento! Tan lento que yo al principio pensaba que no había funciona, y casi un minuto después se ha puesto en marcha!!!  
+
+Lo he repetido y efectivamente, ha funcionado, pero super lento!!!! joder!!!!
+
+Voy a intentar recompilar usando el script del otro proyecto, para generar unos ficheros que pueda usar directamente en el otro proyecto a ver qué pasa.... no tengo muchas esperanzas, pero lo tengo que probar....
+
+
