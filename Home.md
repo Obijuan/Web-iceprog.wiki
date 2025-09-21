@@ -694,5 +694,17 @@ emmake: error: 'make -C libusb-build install VERBOSE=1 -j8' failed (returned 2)
 La cosa peta... por el tema este de los putos threads...
 Lo único que se me ocurre es compilar el proyecto openFPGALoader completo... para ver si la libusb se compila bien
 
+Es posible solo compilar la libusb con este comando:
 
+```bash
+obijuan@JANEL:~/Develop/openFPGALoader_webUSB$ ./build.sh libusb
+Resolving SDK version '3.1.51' to 'sdk-releases-4f416d92fbff66ce79901cfc8263768f1b25dd3e-64bit'
+Installing SDK 'sdk-releases-4f416d92fbff66ce79901cfc8263768f1b25dd3e-64bit'..
+Skipped installing node-20.18.0-64bit, already installed.
+[...]
+make[1]: Leaving directory '/home/obijuan/Develop/openFPGALoader_webUSB/libusb-build/libusb'
+make: *** [Makefile:491: install-recursive] Error 1
+make: Leaving directory '/home/obijuan/Develop/openFPGALoader_webUSB/libusb-build'
+emmake: error: 'make -C libusb-build install VERBOSE=1 -j8' failed (returned 2)
+```
 
