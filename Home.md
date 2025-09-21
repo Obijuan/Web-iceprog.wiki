@@ -654,4 +654,15 @@ Vamos a compilar... a ver qué pasa...
 obijuan@JANEL:~/Develop/openFPGALoader_webUSB$ ./build.sh 
 Resolving SDK version '3.1.51' to 'sdk-releases-4f416d92fbff66ce79901cfc8263768f1b25dd3e-64bit'
 [...]
+npm notice total files: 6
+npm notice
+yowasp-openfpgaloader-1.0.0-5.79.tgz
+~/Develop/openFPGALoader_webUSB
+obijuan@JANEL:~/Develop/openFPGALoader_webUSB$
 ```
+
+Han salido algunos errores, pero se han generado los ficheros `bundle.js` y `openFPGALoader.wasm`
+
+Voy a cambiar el nombre de los ficheros originales (que funcionan, pero con el error de Atomic.wait) para compararlos
+
+
