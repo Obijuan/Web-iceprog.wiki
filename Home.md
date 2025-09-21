@@ -752,7 +752,26 @@ obijuan@JANEL:~/Develop/openFPGALoader-online$
 
 ok... compilar, ha compilado...
 
-La web se ha lanzado correctamente (la del propio proyecto). Como el ejemplo es para la icebreaker, he conectado una icebreak... y HA FUNCIONADO! No sale el error... PERO va muy muy muy lento! Tan lento que yo al principio pensaba que no había funciona, y casi un minuto después se ha puesto en marcha!!!  
+La web se ha lanzado correctamente (la del propio proyecto). He tenido que modificar el fichero `server.py`:
+
+```python
+#!/usr/bin/env python3
+from http.server import HTTPServer, SimpleHTTPRequestHandler
+import ssl
+
+httpd = HTTPServer(('localhost', 4443), SimpleHTTPRequestHandler)
+
+ssl_context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+ssl_context.load_cert_chain(certfile='./server.crt', keyfile='./server.key')
+httpd.socket = ssl_context.wrap_socket(httpd.socket, server_side=True)
+
+print("Serving on https://localhost:4443")
+httpd.serve_forever()
+```
+
+El servidor lo arranco con: `./server.py`
+
+Como el ejemplo es para la icebreaker, he conectado una icebreak... y HA FUNCIONADO! No sale el error... PERO va muy muy muy lento! Tan lento que yo al principio pensaba que no había funcionado, y casi un minuto después se ha puesto en marcha!!!  
 
 Lo he repetido y efectivamente, ha funcionado, pero super lento!!!! joder!!!!
 
