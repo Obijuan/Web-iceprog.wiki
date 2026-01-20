@@ -813,3 +813,15 @@ Propongo un roadmap como si siguiente:
 * Implementar esa arquitectura, paso a paso y poco a poco en Javascript, a través de webusb
 
 He pensado, que antes de eso, voy a hacer aplicaciones web sencillas de acceso a la flash. Lo primero es leer el identificador de la flash, y luego leer posiciones aisladas, mediante interfaz web. Luego hago grabaciones de bytes aislados, o de las unidades mínimas que se puedan grabar... tengo que pensar sobre ello...
+
+## Martes, 20-Enero-2026
+
+Hoy vuelto a ver el estado del proyecto: sigue igual. Se produce exactamente el mismo error... PERO he visto que la grabación sí que se hace. Cuando la placa se queda en un estado raro, se desconecta del USB y al alimentarla ya ejecuta el bitstream correcto
+
+También he visto que si tras la grabación del bitstream se ejecuta el openFPGAloader sin especificar la placa, se genera un error PERO la FPGA se resetea y el bitstream arranca! Es decir, que a muy malas, mientras se soluciona el error se pueden ejecutar a pelo estos dos comandos seguidos y la cosa funcionaría...
+
+Repaso aquí los pasos a seguir:
+
+1. Arrancar Chrome
+2. Ir a la web: 
+1. Conetar la Alhambra al usb
