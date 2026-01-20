@@ -823,5 +823,22 @@ También he visto que si tras la grabación del bitstream se ejecuta el openFPGA
 Repaso aquí los pasos a seguir:
 
 1. Arrancar Chrome
-2. Ir a la web: 
-1. Conetar la Alhambra al usb
+2. Ir a la web:  https://ofl.trabucayre.com/
+3. Conectar la Alhambra al usb
+4. Quitar el driver del puerto serie: `sudo modprobe -r ftdi_sio`
+5. En **Manual Operation** en la web escribir el comando `-b ice40_generic`
+6. Selecciona el bitstream. Por ejemplo Test0 (que enciende el LED en D0)
+7. Pinchar en **Program FPGA**
+8. Selecciconar la Alhambra II
+9. Se programa! Sale el error `Error: Atomics.wait cannot be called in this context`. Y la FPGA se queda en un estado "RARO"
+10. En los comandos poner `-r`
+11. Pinchar otra vez en **Program FPGA**
+12. Ahora sale otro error: `Error: Exited with status 1`. PERO la FPGA se reinicia y el bitstream se caraga. La FPGA Arranca! El LED del D0 se enciende!!!
+
+Ahora ya sí que veo viable hacer una mini-web para cargar bitstreams en la Alhambra-II!!!!! Vaaaamos!!!!! Hay que hacerlo!!!!
+
+
+
+
+
+
