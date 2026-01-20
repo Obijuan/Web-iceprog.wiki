@@ -337,7 +337,7 @@ Lo primer que voy a buscar es un par de bitstreams de pruebas, que los generaré
 Ya tengo los parámetros. Para cargar uno de los bitstream hay que usar este comando:
 
 ```bash
-apio raw "openFPGALoader -b ice40_generic -f test0.bin
+apio raw "openFPGALoader -b ice40_generic -f test0.bin"
 ```
 
 Esto es lo que sucede al realizar la grabación:
