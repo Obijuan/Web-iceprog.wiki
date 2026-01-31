@@ -880,7 +880,9 @@ Parece que lo que estaba fallando era la ejecución de la verificación... tengo
 
 OK... ya funciona la verificación!! Había que meter una pausa tras la lectura. Si se hacía dos seguidas la cosa no iba bien... Seguro que se puede obtimizar de alguna manera
 
+La verificación parece que no funciona, porque he intentado forzar el fallo pero no se ha detectado el error...
 
+Voy a aprovechar para aprender a depurar desde el vscode el código que se está ejecutando en Chrome...
 
 
 
