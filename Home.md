@@ -841,6 +841,17 @@ Ahora ya sí que veo viable hacer una mini-web para cargar bitstreams en la Alha
 
 Voy a probar la página web que tengo en local, para si todo funciona bien
 
+Lo primero es instalar el certifiado en Chrome: /home/obijuan/Develop/Web-iceprog/wiki/web-iceprog/server.crt
+Luego lanzo el servidor:
+
+```bash
+obijuan@JANEL:~/Develop/Web-iceprog/wiki/web-iceprog$ python3 serve.py 
+Serving on https://localhost:4443
+```
+
+Abrimos el Chromo en esa dirección y aparece la web simplificada:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-01-31_01-chrome-test.png)  
 
 
 
