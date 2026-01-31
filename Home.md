@@ -837,6 +837,9 @@ Repaso aquí los pasos a seguir:
 
 Ahora ya sí que veo viable hacer una mini-web para cargar bitstreams en la Alhambra-II!!!!! Vaaaamos!!!!! Hay que hacerlo!!!!
 
+## Sabado, 31-Enero-2026
+
+Voy a probar la página web que tengo en local, para si todo funciona bien
 
 
 
