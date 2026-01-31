@@ -849,7 +849,7 @@ obijuan@JANEL:~/Develop/Web-iceprog/wiki/web-iceprog$ python3 serve.py
 Serving on https://localhost:4443
 ```
 
-Abrimos el Chromo en esa dirección y aparece la web simplificada:
+Abrimos el Chromo en esa dirección `https://localhost:4443` y aparece la web simplificada:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-01-31_01-chrome-test.png)  
 
