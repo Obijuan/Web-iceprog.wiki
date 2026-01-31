@@ -853,6 +853,26 @@ Abrimos el Chromo en esa dirección y aparece la web simplificada:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-01-31_01-chrome-test.png)  
 
+* Conectamos la alhambra II
+* Quitar el driver del puerto serie: `sudo modprobe -r ftdi_sio`
+* Abrimos el fichero: test7.bin
+* Pinchamos en Open: Aparece la Alhambra II. La abrimos
+* Empieza la descarga... PERO VA MUY LENTO!!! debe ser la version sin threads...
+* Se queda el LED de configuración encendido...
+* Cerramos con close
+* Ejecutamos este comando en la consola: `obijuan@JANEL:~$ apio raw "openFPGALoader -b ice40_generic -r"`
+```bash
+obijuan@JANEL:~$ apio raw "openFPGALoader -b ice40_generic -r"
+empty
+Can't read iSerialNumber field from FTDI: considered as empty string
+Jtag frequency : requested 6.00MHz   -> real 6.00MHz  
+obijuan@JANEL:~$
+```
+
+Se apaga el led de configuración, pero la placa no parece resetearse ni arrancar...
+
+
+
 
 
 
