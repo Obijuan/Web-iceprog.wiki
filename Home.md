@@ -869,8 +869,11 @@ Jtag frequency : requested 6.00MHz   -> real 6.00MHz
 obijuan@JANEL:~$
 ```
 
-Se apaga el led de configuración, pero la placa no parece resetearse ni arrancar...
+Se apaga el led de configuración, pero la placa no parece resetearse ni arrancar... Si ahora se hace un reset el bitstream arranca....
 
+Pero... joder... lo que he probado es lo que tenía antes!!! la implementación en Javascript!! Y parece que se ha grabado!!
+
+He llegado a la verificación!!!!
 
 
 
