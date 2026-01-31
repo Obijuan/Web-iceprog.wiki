@@ -878,6 +878,8 @@ He llegado a la verificación!!!!
 Tras varias pruebas... ya he conseguir grabar el primer bitstream y que se muestre!! Es decir, sin que se quede el led de configuración encendido!!!
 Parece que lo que estaba fallando era la ejecución de la verificación... tengo que revisarla! Para estar seguro de que se graba el bitstream correcto... pero... ¡He conseguido grabar un bitstream directamente desde la web! Aunque de momento sólo en local... pero es un gran avance!!!
 
+OK... ya funciona la verificación!! Había que meter una pausa tras la lectura. Si se hacía dos seguidas la cosa no iba bien... Seguro que se puede obtimizar de alguna manera
+
 
 
 
