@@ -899,6 +899,7 @@ Ahora llega la HORA DE LA VERDAD...
 Ha funcionado!!! si señor!!!!! vaaaamos!! Esto es el comienzo!!!   
 Tengo que ver cómo hacer una prueba desde el móvil
 
+Ya estoy en la url en chrome en el móvil. He abierto el fichero test0.bin. Al grabar no me detecta la alhambra porque no la tengo conectada todavía. Necesito el cable para conectar dispositivos usb
 
 
 
