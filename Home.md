@@ -894,5 +894,11 @@ Así aprovecho, además, para recordar cómo se convertian los repositorios en p
 En la configuración del repo, en la izquierda está la opción **pages**
 
 Listo! Ya está disponible aquí:  https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/
+Ahora llega la HORA DE LA VERDAD...
+
+Ha funcionado!!! si señor!!!!! vaaaamos!! Esto es el comienzo!!!   
+Tengo que ver cómo hacer una prueba desde el móvil
+
+
 
 
