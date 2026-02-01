@@ -919,5 +919,10 @@ Y esto es con el Chrome, lanzado desde el VS Code:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-01_02-webfpga-01-chrome.png)  
 
+Para comprobarlo en remoto hay que conectarse a esta URL:  https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/web-fpga-01/
+
+* Firefox: Funciona ok
+* Chrome: OK
+* Móvil: OK
 
 
