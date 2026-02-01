@@ -889,5 +889,10 @@ Confirmo que la verificación NO funciona. Lo que falla es la función de lectur
 
 Antes de seguir con la verificación y la refactorización del código para realizar la grabación del bitstream, voy ponerlo como página web para comprobar si funciona de esa forma, tanto desde el pc como desde el móvil
 
+Así aprovecho, además, para recordar cómo se convertian los repositorios en páginas estáticas
+
+En la configuración del repo, en la izquierda está la opción **pages**
+
+Listo! Ya está disponible aquí:  https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/
 
 
