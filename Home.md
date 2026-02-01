@@ -906,6 +906,9 @@ Es importante meter algún tipo de feedback, porque no se sabe lo que está haci
 
 Tengo que pensar sobre esto... y reorganizarlo
 
+Las notas iniciales, cuando lo hice desde nodejs, están aquí: https://github.com/Obijuan/mynotes/wiki/2019_abril_23:-USB-en-Node.js
+
+
 
 
 
