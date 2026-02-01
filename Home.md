@@ -883,6 +883,11 @@ OK... ya funciona la verificación!! Había que meter una pausa tras la lectura.
 La verificación parece que no funciona, porque he intentado forzar el fallo pero no se ha detectado el error...
 
 Voy a aprovechar para aprender a depurar desde el vscode el código que se está ejecutando en Chrome...
+Confirmo que la verificación NO funciona. Lo que falla es la función de lectura de la flash, que no se está haciendo bien (y devuelve un valor indefinido)
+
+## Domingo, 1-Febrero-2026
+
+Antes de seguir con la verificación y la refactorización del código para realizar la grabación del bitstream, voy ponerlo como página web para comprobar si funciona de esa forma, tanto desde el pc como desde el móvil
 
 
 
