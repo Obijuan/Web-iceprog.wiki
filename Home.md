@@ -908,7 +908,16 @@ Tengo que pensar sobre esto... y reorganizarlo
 
 Las notas iniciales, cuando lo hice desde nodejs, están aquí: https://github.com/Obijuan/mynotes/wiki/2019_abril_23:-USB-en-Node.js
 
+### WebFPGA-01
 
+Empiezo con una primera aplicación web que simplemente detecte si el webusb está soportado o no por el navegador
+Lo probamos primero en local con el Firefox. La URL a utilizar es esta:  https://localhost:4443/web-fpga-01/
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-01_01-webfpga-01-firefox.png)  
+
+Y esto es con el Chrome, lanzado desde el VS Code:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-01_02-webfpga-01-chrome.png)  
 
 
 
