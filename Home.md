@@ -904,6 +904,7 @@ OK... HA FUNCIONADO!!! Es la puta caña de españa!!! Va un poco lento... pero b
 
 Es importante meter algún tipo de feedback, porque no se sabe lo que está haciendo... La segunda vez que he ido a grabar se queda como eternamente... todavía hay mucho que mejorar
 
+Tengo que pensar sobre esto... y reorganizarlo
 
 
 
