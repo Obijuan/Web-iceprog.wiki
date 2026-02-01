@@ -900,6 +900,11 @@ Ha funcionado!!! si señor!!!!! vaaaamos!! Esto es el comienzo!!!
 Tengo que ver cómo hacer una prueba desde el móvil
 
 Ya estoy en la url en chrome en el móvil. He abierto el fichero test0.bin. Al grabar no me detecta la alhambra porque no la tengo conectada todavía. Necesito el cable para conectar dispositivos usb
+OK... HA FUNCIONADO!!! Es la puta caña de españa!!! Va un poco lento... pero bueno...  Madre mía... grabando el bitstream directamente desde el móvil... flipo en colores....
+
+Es importante meter algún tipo de feedback, porque no se sabe lo que está haciendo... La segunda vez que he ido a grabar se queda como eternamente... todavía hay mucho que mejorar
+
+
 
 
 
