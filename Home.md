@@ -925,4 +925,10 @@ Para comprobarlo en remoto hay que conectarse a esta URL:  https://obijuan.githu
 * Chrome: OK
 * Móvil: OK
 
+## Lunes, 2-Febrero-2026
+
+### WebFPGA-02
+
+Vamos con la siguiente versión. Nos vamos a centrar ahora en la apertura del dispositivo USB
+
 
