@@ -958,3 +958,15 @@ Si nos conectamos desde Firefox, nos indica que no se soporta el webusb (igual q
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-07-firefox.png)  
 
+
+
+
+🚧 TODO  🚧
+
+https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/web-fpga-02/
+
+* Probar en la url remota
+   - En chrome
+   - En movil
+   - En firefox
+
