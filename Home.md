@@ -929,6 +929,27 @@ Para comprobarlo en remoto hay que conectarse a esta URL:  https://obijuan.githu
 
 ### WebFPGA-02
 
-Vamos con la siguiente versión. Nos vamos a centrar ahora en la apertura del dispositivo USB
+Vamos con la siguiente versión. Nos vamos a centrar ahora en la apertura del dispositivo USB. Ahora aparece un botón para conectarse a la Alhambra-II, siempre y cuando el navegador soporte webusb
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-02-chrome.png)  
+
+Si la Alhambra-II NO está conectada, al apretar el botón esto es lo que aparece:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-02-chrome-fail.png)  
+
+Pero cuando está conectada la Alhambra-II, lo que tenemos es esto:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-03-chrome-ok.png)  
+
+Aparece la Alhambra-II. Pinchamos en ella y se nos activa el botón de Connect
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-04-chrome-connect.png)  
+
+Pinchamos en el botón de Connect y nos aparecen en la ventana principal los datos de la Alhambra-II. ¡Estamos conectados!
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-05-chrome-connect-ok.png)  
+
+Estar conectado significa que le hemos otorgado permisos al Chrome para intercambiar información con ese dispositivo (y sólo ese)
+
 
 
