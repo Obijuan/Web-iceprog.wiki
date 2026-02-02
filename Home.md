@@ -965,8 +965,9 @@ Si nos conectamos desde Firefox, nos indica que no se soporta el webusb (igual q
 
 https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/web-fpga-02/
 
+* Comentar lo que ocurre al desconectar 
 * Probar en la url remota
-   - En chrome
-   - En movil
-   - En firefox
+   - En chrome: OK
+   - En movil: OK (Sacar foto, con otro movil)
+   - En firefox: OK
 
