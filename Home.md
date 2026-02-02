@@ -950,6 +950,6 @@ Pinchamos en el botón de Connect y nos aparecen en la ventana principal los dat
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-05-chrome-connect-ok.png)  
 
 Estar conectado significa que le hemos otorgado permisos al Chrome para intercambiar información con ese dispositivo (y sólo ese)
+Si volvemos a pinchar en el botón de **Conectar**, se nos vuelve a abrir la ventana anterior donde aparece la Alhambra pero nos indica que la placaa ya está asociada al navegador previamente (paired). No pasa nada si la volvemos a seleccionar y le damos de nuevo a connect
 
-
-
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-06-chrome-paired.png)  
