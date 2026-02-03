@@ -1018,6 +1018,20 @@ Esta versión del programa hacemos un RESET del FTDI:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_08-webfpga-05-chrome.png)  
 
+### WebFPGA-06
+
+En esta version se añade un botón para leer el bitstream. Al conectarnos aparece esto:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_09-webfpga-06-chrome.png)  
+
+Cargamos un bitstream (por ejemplo el test0.bin):
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_10-webfpga-06-chrome-bitstream.png)  
+
+Y ahora le damos a inicializar el hardware:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_11-webfpga-06-chrome-ok.png)  
+
 
 
 🚧 TODO  🚧
