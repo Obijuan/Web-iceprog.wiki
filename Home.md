@@ -1002,6 +1002,10 @@ Ya está listo! Si ahora desconectamos, el botón de inicializar hardware desapa
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_07-webfpga-04-chrome-disconnect.png)   
 
+Lo prueba en remoto, tanto con Chrome y con el móvil y funciona perfecto!
+
+https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/web-fpga-04/
+
 🚧 TODO  🚧
 
 
