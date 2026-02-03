@@ -1044,6 +1044,20 @@ Tras esta configuración, los pines del FTDI funcionan como sclk, MISO y MOSI
 
 ### WebFPGA-08
 
+Preparar la FPGA para recibir el bitstream. Al conectarse aparece esta pantalla:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_13-webfpga-08-chrome.png)  
+
+Pinchamos en Inicializar. Tras la inicializacion aparece un boton nuevo: Preparar
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_14-webfpga-08-chrome.png)  
+
+Lo pinchamos: Vemos en la FPGAj cómo el LED naranja de configuración se enciende durante un tiempo (aunque no parece resetearse el bitstream. Es es porque la IA no ha usado los pines correctos. Esto luego lo modifico)
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_15-webfpga-08-chrome.png)  
+
+### WebFPGA-09
+
 🚧 TODO  🚧
 
 
