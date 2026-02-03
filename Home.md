@@ -982,7 +982,15 @@ He modificado esta version para intentar reconectarse, dado que ya tiene los per
 
 ### WebFPGA-04
 
-En esta versión vamos a abrir 
+En esta versión vamos a abrir el dispositivo, para acceder. Esta es la pantalla inicial:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_03-webfpga-04-chrome-init.png)  
+
+Nos conectamos. Aparece un botón nuevo y un log (que está muy chulo):
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_04-webfpga-04-chrome-ok.png)  
+
+
 
 🚧 TODO  🚧
 
