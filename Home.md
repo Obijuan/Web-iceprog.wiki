@@ -1032,7 +1032,7 @@ Y ahora le damos a inicializar el hardware:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_11-webfpga-06-chrome-ok.png)  
 
-
+### WebFPGA-07
 
 🚧 TODO  🚧
 
