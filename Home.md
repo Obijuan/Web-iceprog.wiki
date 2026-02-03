@@ -990,7 +990,17 @@ Nos conectamos. Aparece un botón nuevo y un log (que está muy chulo):
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_04-webfpga-04-chrome-ok.png)  
 
+Pinchamos en **Inicializar hardware**. Se abre el dispositivo, pero al intentar acceder se produce el error "Failed to execute 'claimInterface' on 'USBDevice': Unable to claim interface"
 
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_05-webfpga-04-chrome-error-claim.png)  
+
+Esto es debido al driver serie. En la consola ejecutamos `sudo modprobe -r ftdi_sio` y volvemos a pinchar en **inicializar hardware**
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_06-webfpga-04-chrome-ok.png)  
+
+Ya está listo! Si ahora desconectamos, el botón de inicializar hardware desaparece y vemos un mensaje en la consola
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_07-webfpga-04-chrome-disconnect.png)   
 
 🚧 TODO  🚧
 
