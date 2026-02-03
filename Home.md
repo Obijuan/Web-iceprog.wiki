@@ -958,16 +958,16 @@ Si nos conectamos desde Firefox, nos indica que no se soporta el webusb (igual q
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-02_02-webfpga-07-firefox.png)  
 
+Esta versión se ha probado en remoto, en las 3 opciones: con Chrome, con Firefox y con el móvil. Todo ha funcionado bien
 
+https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/web-fpga-02/
+
+## Martes, 3-Febrero-2026
+
+Vamos con el paso 3. Ahora vamos a gestionar las desconexiones de la alhambra
 
 
 🚧 TODO  🚧
 
-https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/web-fpga-02/
 
-* Comentar lo que ocurre al desconectar 
-* Probar en la url remota
-   - En chrome: OK
-   - En movil: OK (Sacar foto, con otro movil)
-   - En firefox: OK
 
