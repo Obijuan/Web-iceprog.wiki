@@ -1006,6 +1006,20 @@ Lo prueba en remoto, tanto con Chrome y con el móvil y funciona perfecto!
 
 https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/web-fpga-04/
 
+### WebFPGA-05
+
+Empezamos la comunicación con el FTDI. Para la programación de la FPGA se usa el SPI que tiene el FTDI. También tiene una interfaz serie asíncrona, pero para programar usamos el SPI. Dentro del FTI, el SPI se llama MPSSE (Motor de protocolo serie síncrono)
+
+Para comunicarnos por USB usamos diferentes comandos. Uno de ellos es *controlTransferOut()* se sirve para enviar comandos de configuración del CHIP: resetearlo, establacer la velocidad, etc...
+
+Estos comandos de configuración los estoy llevando al módulo ftdi.js
+
+Esta versión del programa hacemos un RESET del FTDI:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_08-webfpga-05-chrome.png)  
+
+
+
 🚧 TODO  🚧
 
 
