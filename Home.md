@@ -1038,7 +1038,9 @@ Es el momento de configurar el MPSSE (Multi-Protocol Synchronous Serial Engine) 
 El programa es similar al anterior, pero llamando a un comando más
 Lo que dice la IA y lo tengo yo para configurar el SPI es diferente. Pero primero pongo lo de la IA, y luego lo customizo yo
 
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_12-webfpga-07-chrome.png)  
 
+### WebFPGA-08
 
 🚧 TODO  🚧
 
