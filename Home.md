@@ -982,6 +982,8 @@ He modificado esta version para intentar reconectarse, dado que ya tiene los per
 
 ### WebFPGA-04
 
+En esta versión vamos a abrir 
+
 🚧 TODO  🚧
 
 
