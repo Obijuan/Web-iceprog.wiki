@@ -1034,6 +1034,12 @@ Y ahora le damos a inicializar el hardware:
 
 ### WebFPGA-07
 
+Es el momento de configurar el MPSSE (Multi-Protocol Synchronous Serial Engine) del FTDI, que se usa para comunicarse con la FPGA por el SPI
+El programa es similar al anterior, pero llamando a un comando más
+Lo que dice la IA y lo tengo yo para configurar el SPI es diferente. Pero primero pongo lo de la IA, y luego lo customizo yo
+
+
+
 🚧 TODO  🚧
 
 
