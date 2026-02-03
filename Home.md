@@ -964,6 +964,8 @@ https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/web-fpga-02/
 
 ## Martes, 3-Febrero-2026
 
+### WebFPGA-03
+
 Vamos con el paso 3. Ahora vamos a gestionar las desconexiones de la alhambra
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_01-webfpga-03-chrome.png)  
@@ -975,6 +977,10 @@ Conectamos la placa igual que en el paso anterior:
 Si ahora desconectamos la placa, se vuelve al estado inicial
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_03-webfpga-03-chrome-disconnect.png)  
+
+He modificado esta version para intentar reconectarse, dado que ya tiene los permisos... pero parece que al desconetar y volver a conectar no se genera ese evento. Hay que volver a conectar normalmente... Tampoco es nada grave...
+
+### WebFPGA-04
 
 🚧 TODO  🚧
 
