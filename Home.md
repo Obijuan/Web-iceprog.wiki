@@ -1040,6 +1040,8 @@ Lo que dice la IA y lo tengo yo para configurar el SPI es diferente. Pero primer
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_12-webfpga-07-chrome.png)  
 
+Tras esta configuración, los pines del FTDI funcionan como sclk, MISO y MOSI
+
 ### WebFPGA-08
 
 🚧 TODO  🚧
