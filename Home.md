@@ -1078,7 +1078,17 @@ Físicamente en la FPGA no ocurre nada. En realidad la IA no sabe el protocolo d
 
 Hay que tener muy claras las conexiones hardware entre el FTDI, la memoria flash y la FPGA para seguir avanzando
 
+Este es el conexionado
 
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-04_03-FTDI-FLASH-FPGA-diagram.svg)   
+
+El FTDI siempre hace de MASTER, y sólo puede acceder a la FLASH (No puede acceder a la FPGA. Habría que colocar jumpers en la placa para intercambiar miso y mosi). La FPGA también hace sólo de Máster. Tanto en la configuración como cuando se usa como el acceso a la flash dentro de un periférico nuestro. Sólo hay un master en un momento: Bien la grabación de la flash desde el PC (FTDI es el máster), o bien cuando la FPGA se está configurando (La FPGA es el máster)
+
+La señal SS del SPI está conectada al LED de configuración (amarillo) de la Alhambra II. Por tanto, bien a través del FTDI, o bien directamente a través de la FPGA, podemos acceder a este LED, que es **activo a nivel bajo**
+
+La señal CRESET, que es activa a nivel bajo, nos permite **RESETEAR** la FPGA, y que por tanto se borre su memoria de configuración y se cargue de nuevo desde la flash. Esto lo podemos hacer por software desde el FTDI!
+
+El Bit CDONE nos indica el estado de la FPGA. Cuando CDONE=1, significa que la FPGA está **LISTA**. Es decir, que se ha configurado correctamente!. Mientras esté a nivel bajo (0), significa que NO está configurada
 
 🚧 TODO  🚧
 
