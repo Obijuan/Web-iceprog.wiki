@@ -1072,6 +1072,9 @@ Si apretamos en la descarga del bitstream, obtenemos un mensaje de error porque 
 
 Físicamente en la FPGA no ocurre nada. En realidad la IA no sabe el protocolo de programación de la FPGA, ni los pines que hay entre el FTDI y la Alhambra. Por eso se los "inventa". Pero este programa me sirve de base para ir migrando todas las funciones del FTDI
 
+¡Ya lo entiendo! En realidad, la IA está intentando enviar el bitstream directamente a la FPGA. Sería viable, pero en el caso de la Alhambra-II no se puede. Sólo se tiene acceso a la flash desde el FTDI. NO se puede hacer carga directa en la fpga
+
+
 🚧 TODO  🚧
 
 
