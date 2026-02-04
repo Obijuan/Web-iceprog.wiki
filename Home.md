@@ -1056,7 +1056,21 @@ Lo pinchamos: Vemos en la FPGAj cómo el LED naranja de configuración se encien
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-03_15-webfpga-08-chrome.png)  
 
+## Miércoles, 4-Febrero-2026
+
 ### WebFPGA-09
+
+En esta version se implementa el botón para la descarga del bitstream. El código generado por la IA casi seguro que no funcionará, pero me servirá de guía para las siguientes pruebas, sobre todo en la parte de la interfaz gráfica
+
+El funcionamiento es como antes. Primero nos conectamos a la placa. Luego pinchamos en el botón de **Inicializar hardware** y después en **Preparar la FPGA**. Esta es la pantalla que aparece. Vemos que sale el nuevo botón para descargar el bitstream
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-04_01-webfpga-09-chrome.png)  
+
+Si apretamos en la descarga del bitstream, obtenemos un mensaje de error porque no hemos seleccionado el bitstream. Seleccionamos **test0.bin** y pulsamos el botón. Empieza una "descarga" muy rápida y la interfaz queda así:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-04_02-webfpga-09-chrome-program.png)  
+
+Físicamente en la FPGA no ocurre nada. En realidad la IA no sabe el protocolo de programación de la FPGA, ni los pines que hay entre el FTDI y la Alhambra. Por eso se los "inventa". Pero este programa me sirve de base para ir migrando todas las funciones del FTDI
 
 🚧 TODO  🚧
 
