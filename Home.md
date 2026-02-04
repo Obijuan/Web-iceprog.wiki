@@ -1074,6 +1074,10 @@ Físicamente en la FPGA no ocurre nada. En realidad la IA no sabe el protocolo d
 
 ¡Ya lo entiendo! En realidad, la IA está intentando enviar el bitstream directamente a la FPGA. Sería viable, pero en el caso de la Alhambra-II no se puede. Sólo se tiene acceso a la flash desde el FTDI. NO se puede hacer carga directa en la fpga
 
+### Conexiones entre FTDI, Flash y FPGA
+
+Hay que tener muy claras las conexiones hardware entre el FTDI, la memoria flash y la FPGA
+
 
 🚧 TODO  🚧
 
