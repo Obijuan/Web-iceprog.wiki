@@ -1076,7 +1076,8 @@ Físicamente en la FPGA no ocurre nada. En realidad la IA no sabe el protocolo d
 
 ### Conexiones entre FTDI, Flash y FPGA
 
-Hay que tener muy claras las conexiones hardware entre el FTDI, la memoria flash y la FPGA
+Hay que tener muy claras las conexiones hardware entre el FTDI, la memoria flash y la FPGA para seguir avanzando
+
 
 
 🚧 TODO  🚧
