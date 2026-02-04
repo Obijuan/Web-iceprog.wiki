@@ -1090,6 +1090,15 @@ La señal CRESET, que es activa a nivel bajo, nos permite **RESETEAR** la FPGA, 
 
 El Bit CDONE nos indica el estado de la FPGA. Cuando CDONE=1, significa que la FPGA está **LISTA**. Es decir, que se ha configurado correctamente!. Mientras esté a nivel bajo (0), significa que NO está configurada
 
+Parece que tiene sentido empezar a trabajar con WEBFPGA con las señales individuales. Esto es algo que se puede comprobar si funciona bien, y que nos sirve para luego tener herramientas WEB de monitorio/control de la FPGA (u otros dispositivos que usen FTDI)
+
+Tendría mucho sentido hacer una app web hola mundo que simplemente realice un RESET de la FPGA. Pero hacerla bien. Gestionando todos los casos de posibles fallos del USB, el driver sio en linux, etc... Y que por supuesto funcione perfectamente desde el móvil!
+
+Creo que voy a ir en esa línea, para tener una base sólida de webFPGA
+
+### WEB-FPGA-reset
+
+
 🚧 TODO  🚧
 
 
