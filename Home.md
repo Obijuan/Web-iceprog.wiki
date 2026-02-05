@@ -1106,7 +1106,13 @@ Una vez establecidad la conexión, esta es la pinta que tiene la aplicación:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-04_04-webfpga-reset-10.png)  
 
+En Linux, al conectarse, si está cargado el driver sale este mensaje de error
 
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-04_05-webfpga-reset-driver-error.png)  
+
+Lo bueno es que se ofrece el comando para solucionarlo. Se copy y pega en la consola, y ya nos podemos conectar
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-04_06-webfpga-reset-ok.png)  
 
 🚧 TODO  🚧
 
