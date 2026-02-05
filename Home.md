@@ -1096,7 +1096,13 @@ Tendría mucho sentido hacer una app web hola mundo que simplemente realice un R
 
 Creo que voy a ir en esa línea, para tener una base sólida de webFPGA
 
-### WEB-FPGA-reset
+### Alhambra-WEBTools
+
+Vamos a empezar las WEBTools para la Alhambra-II. La primera aplicación simplemente permite conectar/desconectarse y hacer un RESET
+
+Una vez establecidad la conexión, esta es la pinta que tiene la aplicación:
+
+
 
 
 🚧 TODO  🚧
