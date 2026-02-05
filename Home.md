@@ -1100,8 +1100,11 @@ Creo que voy a ir en esa línea, para tener una base sólida de webFPGA
 
 Vamos a empezar las WEBTools para la Alhambra-II. La primera aplicación simplemente permite conectar/desconectarse y hacer un RESET
 
+https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/webFPGA-reset/
+
 Una vez establecidad la conexión, esta es la pinta que tiene la aplicación:
 
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-04_04-webfpga-reset-10.png)  
 
 
 
