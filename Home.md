@@ -1114,6 +1114,22 @@ Lo bueno es que se ofrece el comando para solucionarlo. Se copy y pega en la con
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-04_06-webfpga-reset-ok.png)  
 
+Pinchamos en el botón de RESET FPGA, y ¡Funciona!
+
+También funciona en el móvil.... pero la interfaz sale un pelín pequeña
+
+## Jueves, 5-Febrero-2026
+
+### Alhambra-WEBTools
+
+Ya está la nueva versión, que incluye una consola donde se muestran los mensajes de lo que ocurre. Esta consola se puede abrir y cerrar
+
+ ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-05_01-Alhambra-WEBTools-log-on.png)  
+
+Esta mini-consola se puede ocultar:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-05_02-Alhambra-WEBTools-log-close.png)  
+
 🚧 TODO  🚧
 
 
