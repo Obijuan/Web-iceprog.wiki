@@ -1130,6 +1130,12 @@ Esta mini-consola se puede ocultar:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-05_02-Alhambra-WEBTools-log-close.png)  
 
+He añadido un botón para limpiar la consola:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-05_03-Alhambra-WEBTools-log-clear.png)  
+
+
+
 🚧 TODO  🚧
 
 
