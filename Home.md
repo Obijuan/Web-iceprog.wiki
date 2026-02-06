@@ -1134,6 +1134,14 @@ He añadido un botón para limpiar la consola:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-05_03-Alhambra-WEBTools-log-clear.png)  
 
+## Viernes, 6-Febrero-2026
+
+### Alhambra-WEBTools
+
+Ya tengo una versión que cierra el bucle. Realiza un reset al apretar el pulsador. Se espera unos 200ms y se lee el pin cdone para comprobar si la FPGA ya se ha configurado
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-06_01-Alhambra-WEBTools-cdone.png)  
+
 
 
 🚧 TODO  🚧
