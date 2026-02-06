@@ -1142,6 +1142,7 @@ Ya tengo una versión que cierra el bucle. Realiza un reset al apretar el pulsad
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-06_01-Alhambra-WEBTools-cdone.png)  
 
+Comprobado que funciona con el Chrome en remoto y el móvil!!!! Vaaaamos!!!!!
 
 
 🚧 TODO  🚧
