@@ -1146,6 +1146,15 @@ Comprobado que funciona con el Chrome en remoto y el móvil!!!! Vaaaamos!!!!!
 
 Estoy intentando leer el identificador de la flash con el código nuevo, pero NO lo consigo... sin embargo, con el código antiguio sí que se lee. Estoy haciendo algo mal y no lo logro detectar. El programa que funciona bien es test-01.js. Así que voy a dejar en test-02.js solo lo necesario para leer el flash id, y eliminar el resto
 
+## Viernes, 6-Febrero-2026
+
+### Alhambra-WEBTools
+
+Ya lo tengo solucionado. La aplicación ya lee perfectamente el identificador de la flash, y lo muestra en la consola
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-07_01-Alhambra-WEBTools-flash-id.png)  
+
+En el móvil funciona perféctamente!!. En la siguiente versión voy a hacer que este identificador se muestre en la interfaz gráfca, y no sólo en la consola
 
 
 🚧 TODO  🚧
