@@ -1156,6 +1156,15 @@ Ya lo tengo solucionado. La aplicación ya lee perfectamente el identificador de
 
 En el móvil funciona perféctamente!!. En la siguiente versión voy a hacer que este identificador se muestre en la interfaz gráfca, y no sólo en la consola
 
+Listo! Al apretar el botón aparece la información encima del botón
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-07_02-Alhambra-WEBTools-flash-id.png)  
+
+Esta es la URL: https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/webFPGA-reset/index.html
+
+Si desconectamos se dejan de mostrar toda la información, salvo el botón de conectar.
+
+Funciona perfectamente en el móvil!!
 
 🚧 TODO  🚧
 
