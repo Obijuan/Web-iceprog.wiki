@@ -1166,6 +1166,18 @@ Si desconectamos se dejan de mostrar toda la información, salvo el botón de co
 
 Funciona perfectamente en el móvil!!
 
+## Domingo, 8-Febrero-2026
+
+El siguiente paso es la lectura de un byte de la memoria flash. La memoria flash ya la manejamos desde la FPGA, y tenemos los comandos controlados. Toda la información está en este cuaderno técnico: [CT.15: Memoria flash SPI](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI)  
+
+En concreto nos interesa el apartado [Primeros 8 bytes del bitstream](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI#primeros-8-bytes-del-bitstream)
+
+Esos son los bytes de prueba que vamos a leer, que siempre son los mismos. Así comprobamos que la lectura es correcta
+
+El comando a utilizar es READ (0x03) Seguido de los 3 bytes con la dirección (en big-endian) y un dummy byte para la lectura del byte
+
+
+
 🚧 TODO  🚧
 
 
