@@ -1182,6 +1182,11 @@ Listo!!!! Funciona!!! Por defecto se ha cableado la dirección 0x000004 de donde
 
 En el móvil funciona también de lujo!!!!
 
+En esta siguiente version he añadido la visualizacion gráfica, y la introducción de la dirección mediante teclado. Funciona perfecto tanto en móvil como en navegador:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-08_02-Alhambra-WEBTools-flash-read8-addr.png)  
+
+
 
 🚧 TODO  🚧
 
