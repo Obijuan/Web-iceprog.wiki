@@ -1186,6 +1186,9 @@ En esta siguiente version he añadido la visualizacion gráfica, y la introducci
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-08_02-Alhambra-WEBTools-flash-read8-addr.png)  
 
+Sigo con la IA a tope, añadiendo cosas de interfaz. Ahora he puesto unos botones de autoincremento de la dirección. Ahora es mucho más fácil navegar por la memoria y ver valores
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-08_03-Alhambra-WEBTools-flash-read8-arrows.png)  
 
 
 🚧 TODO  🚧
