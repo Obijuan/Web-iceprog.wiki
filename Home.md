@@ -1176,6 +1176,10 @@ Esos son los bytes de prueba que vamos a leer, que siempre son los mismos. Así 
 
 El comando a utilizar es READ (0x03) Seguido de los 3 bytes con la dirección (en big-endian) y un dummy byte para la lectura del byte
 
+Listo!!!! Funciona!!! Por defecto se ha cableado la dirección 0x000004 de donde se debe leer el byte 0x7E
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-08_01-Alhambra-WEBTools-flash-read8.png)  
+
 
 
 🚧 TODO  🚧
