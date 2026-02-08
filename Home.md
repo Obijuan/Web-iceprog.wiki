@@ -1190,6 +1190,11 @@ Sigo con la IA a tope, añadiendo cosas de interfaz. Ahora he puesto unos botone
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-08_03-Alhambra-WEBTools-flash-read8-arrows.png)  
 
+Funciona perfecto también en el móvil!!!!! Vaaaamos!!!!
+
+URL: https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/webFPGA-reset/index.html
+
+
 
 🚧 TODO  🚧
 
