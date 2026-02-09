@@ -1194,7 +1194,15 @@ Funciona perfecto también en el móvil!!!!! Vaaaamos!!!!
 
 URL: https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/webFPGA-reset/index.html
 
+## Lunes, 9-Febrero-2026
 
+## WebFPGA-tools
+
+Comenzamos una nueva línea, a partir de la anterior. La anterior se deja para hacer pruebas y mostrarlo por redes sociales. Esta nueva es la versión de "development", encaminada a la grabación de datos y finalmente de bitstreams!
+
+Empezamos con una vista de volcado hexadecimal de los bytes de la flash, a partir de la dirección actual
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-09_01-webFPGA-tools-hexdump.png)  
 
 🚧 TODO  🚧
 
