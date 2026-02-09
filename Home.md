@@ -1210,6 +1210,16 @@ https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/webFPGA-tools/index.html
 
 Funciona perfectamente en el móvil y en Chrome
 
+### Borrado de la flash
+
+Es el momento de probar el borrado de la flash. Es la operación necesaria para poder grabarla (hay que dejar todos los bits a 1). El borrado se hace en bloques de 64KB
+
+Ya tengo una primera versión, PERO no se borra el bloque. Estoy intentando borrar el bloque 0x040000, que contiene un patrón conocido. Sin embargo no se borra nada. Tampoco se produce ningún error. Lo he repasado varias veces, pero no encuentro el problema. Tiene que ser algo chorra...
+
+Así que voy a seguir el enfoque de modifcar test-01.js (que sí funciona), adaptándolo a la nueva biblioteca ftdi... Primero voy a migrar lo previo a la grabación del bitstream, y luego iré migrando la parte del borrado, a ver si encuentro el error...
+
+
+
 🚧 TODO  🚧
 
 
