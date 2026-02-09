@@ -1204,6 +1204,12 @@ Empezamos con una vista de volcado hexadecimal de los bytes de la flash, a parti
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-09_01-webFPGA-tools-hexdump.png)  
 
+Esta es la URL:
+
+https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/webFPGA-tools/index.html
+
+Funciona perfectamente en el móvil y en Chrome
+
 🚧 TODO  🚧
 
 
