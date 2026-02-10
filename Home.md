@@ -1231,6 +1231,7 @@ USB abierto
 ✅ MPSSE: INIT: OK!
 ✅FLASH-ID:  0xef 0x40 0x16 0x0
 Cdone: low
+🚧 DEBUG 🚧
 ✅FLASH-ID: flash ID:  0xef 0x40 0x16 0x0
 FLASH: Power Down. START!
 FLASH: Power Down. STOP!
@@ -1270,8 +1271,11 @@ FLASH: Power Down. STOP!
 Llega bien aquí tras power_down....
 cdone: low
 Bye.
+
 ```
 Sigo sustituyendo las funciones actuales por las nuevas, manteniendo el mismo log de salida
+La impresión de 🚧 DEBUG 🚧 indica el estado por donva va la migración
+
 
 🚧 TODO  🚧
 
