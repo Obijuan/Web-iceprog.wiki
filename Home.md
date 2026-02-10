@@ -1218,9 +1218,61 @@ Ya tengo una primera versión, PERO no se borra el bloque. Estoy intentando borr
 
 Así que voy a seguir el enfoque de modifcar test-01.js (que sí funciona), adaptándolo a la nueva biblioteca ftdi... Primero voy a migrar lo previo a la grabación del bitstream, y luego iré migrando la parte del borrado, a ver si encuentro el error...
 
+## Lunes, 10-Febrero-2026
 
+## WebFPGA-tools
+
+### Borrado de la flash
+
+Sigo avanzando con test-03.js. El log que sale es:
+
+```bash
+USB abierto
+✅ MPSSE: INIT: OK!
+✅FLASH-ID:  0xef 0x40 0x16 0x0
+Cdone: low
+✅FLASH-ID: flash ID:  0xef 0x40 0x16 0x0
+FLASH: Power Down. START!
+FLASH: Power Down. STOP!
+-----> FUNCTION LOAD-BITSTREAM ---
+Length: 135100
+reset..
+cdone: low
+**************************** TEST1 *******
+✅FLASH-ID: flash ID:  0xef 0x40 0x16 0x0
+Length: 135100
+✅Erase
+cdone: low
+**************************** TEST2 *******
+✅FLASH-ID: flash ID:  0xef 0x40 0x16 0x0
+Total 256 bytes blocks: 527
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+✅Program
+reading.. for verification!!!!!!!!!!!!!!
+✅Verify: OK!
+cdone: low
+**************************** TEST4 *******
+✅FLASH-ID: flash ID:  0x0 0x0 0x0 0x0
+Hay que hacer reset!
+Llamando a Power down...
+FLASH: Power Down. START!
+FLASH: Power Down. STOP!
+Llega bien aquí tras power_down....
+cdone: low
+Bye.
+```
+Sigo sustituyendo las funciones actuales por las nuevas, manteniendo el mismo log de salida
 
 🚧 TODO  🚧
-
 
 
