@@ -1324,8 +1324,9 @@ Estamos listo para pasar al siguiente paso: Comenzar la grabación de bytes!
 
 ### Escritura en la flash
 
-Primero voy a mirar el datasheet de la flash, para comprender mejor la escritura de información...
+Primero voy a mirar el datasheet de la flash, para comprender mejor la escritura de información... La grabación se hace siempre dentro de páginas de 256 bytes. En principio se pueden grabar bytes en cualquier dirección de la página...
 
+Para tene las funciones de grabación de un byte, voy a seguir con el test-03.js... que lo renombro a test-04.js y seguimos por ahí
 
 
 🚧 TODO  🚧
