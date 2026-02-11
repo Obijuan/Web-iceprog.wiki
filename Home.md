@@ -1329,7 +1329,11 @@ Primero voy a mirar el datasheet de la flash, para comprender mejor la escritura
 Para tener las funciones de grabación de un byte, voy a seguir con el test-03.js... que lo renombro a test-04.js y seguimos por ahí.
 OK... ya lo tengo funcionando, aunque todavía me queda pendiente la parte de la verificación
 
-Volvemos al webFPGA tools para implementarlo en la GUI...
+Volvemos al webFPGA tools para implementarlo en la GUI... LISTO!!! Ya tengo la grabación en la flash funcionando!
+
+Estas son las pruebas. Accedemos a la dirección 0x040000 y borramos el bloque
+
+(image)  
 
 
 🚧 TODO  🚧
