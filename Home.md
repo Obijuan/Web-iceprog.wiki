@@ -1314,7 +1314,9 @@ Ahora pulsamos en el botón de Borrar y automáticamente se actualiza la visuali
 
 ¡¡FUNCIONA!!!
 
-Voy a probarlo en remoto y con el móvil....
+Voy a probarlo en remoto y con el móvil.... Comprobado! Funciona perfecto!
+
+
 
 
 
