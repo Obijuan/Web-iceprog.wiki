@@ -1322,7 +1322,9 @@ URL: https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/webFPGA-tools/index.
 
 Estamos listo para pasar al siguiente paso: Comenzar la grabación de bytes!
 
+### Escritura en la flash
 
+Primero voy a mirar el datasheet de la flash, para comprender mejor la escritura de información...
 
 
 
