@@ -1339,7 +1339,7 @@ Ahora pinchamos en Grabar Byte, que por defecto graba el valor 0xAA. Al hacerlo 
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-11_04-webFPGA-tools-write-2.png)  
 
-¡¡FUNCIONA!!!
+¡¡FUNCIONA!!! Y también en el móvil, claro...
 
 
 🚧 TODO  🚧
