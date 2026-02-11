@@ -1316,6 +1316,8 @@ Ahora pulsamos en el botón de Borrar y automáticamente se actualiza la visuali
 
 Voy a probarlo en remoto y con el móvil.... Comprobado! Funciona perfecto!
 
+Lo he modificado para realizar el borrado en la dirección indicada en el cajetin de lectura. He usado la dirección 0x050000 para las pruebas... y funciona.
+
 
 
 
