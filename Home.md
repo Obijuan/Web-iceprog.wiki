@@ -1318,8 +1318,9 @@ Voy a probarlo en remoto y con el móvil.... Comprobado! Funciona perfecto!
 
 Lo he modificado para realizar el borrado en la dirección indicada en el cajetin de lectura. He usado la dirección 0x050000 para las pruebas... y funciona.  Comprobado también en remoto y en el móvil!!!!
 
-Estamos listo para pasar al siguiente paso: Comenzar la grabación de bytes!
+URL: https://obijuan.github.io/Web-iceprog/wiki/web-iceprog/webFPGA-tools/index.html
 
+Estamos listo para pasar al siguiente paso: Comenzar la grabación de bytes!
 
 
 
