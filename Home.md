@@ -1333,7 +1333,8 @@ Volvemos al webFPGA tools para implementarlo en la GUI... LISTO!!! Ya tengo la g
 
 Estas son las pruebas. Accedemos a la dirección 0x040000 y borramos el bloque
 
-(image)  
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-11_03-webFPGA-tools-write-1.png)  
+
 
 
 🚧 TODO  🚧
