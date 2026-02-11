@@ -1335,6 +1335,11 @@ Estas son las pruebas. Accedemos a la dirección 0x040000 y borramos el bloque
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-11_03-webFPGA-tools-write-1.png)  
 
+Ahora pinchamos en Grabar Byte, que por defecto graba el valor 0xAA. Al hacerlo efectivamente vemos este valor en la dirección 0x040000
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-11_04-webFPGA-tools-write-2.png)  
+
+¡¡FUNCIONA!!!
 
 
 🚧 TODO  🚧
