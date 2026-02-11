@@ -1276,6 +1276,48 @@ Bye.
 Sigo sustituyendo las funciones actuales por las nuevas, manteniendo el mismo log de salida
 La impresión de 🚧 DEBUG 🚧 indica el estado por donva va la migración
 
+## WebFPGA-tools
+
+### Borrado de la flash
+
+Sigo modificando el test-03.js. Ya he llegado a la parte de borrado, y tengo implementadas las funciones de borrado que lo hacen perfecto!
+Las he metido en la aplicación y ¡Ya se borra la FLASH!!! vaaaaamos!!!
+
+Para realizar pruebas necesito guardar datos temporales en la dirección 0x040000, y luego comprobar que efectivamente se borran. Voy a seguir el enfoque de la sección [Acceso a la FLASH desde el PC](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.15:-Memoria-flash-SPI#acceso-a-la-flash-desde-el-pc)  
+
+Primero guardamos 8 bytes en la flash, a partir de la dirección 0x04_00_00, que están en el fichero testFlash.bin:
+
+```bash
+obijuan@JANEL:~/Develop/Web-iceprog/wiki/web-iceprog/webFPGA-tools$ apio raw "iceprog -o 0x040000 testFlash.bin"
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x16 0x00
+file size: 8
+erase 64kB sector at 0x040000..
+programming..
+done.                 
+reading..
+VERIFY OK             
+cdone: high
+Bye.
+```
+
+Abrimos la aplicación y comprobamos que efectivamente los bytes están ahí:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-11_01-webFPGA-tools-erase-1.png)  
+
+Ahora pulsamos en el botón de Borrar y automáticamente se actualiza la visualización. Ahora vemos que efectivamente todo está a `FF` (que significa borrado)
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-11_01-webFPGA-tools-erase-2.png)  
+
+¡¡FUNCIONA!!!
+
+Voy a probarlo en remoto y con el móvil....
+
+
+
 
 🚧 TODO  🚧
 
