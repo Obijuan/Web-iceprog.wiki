@@ -1353,6 +1353,18 @@ Al conectarse aparece en la parte inferior la zona para realizar la carga del bi
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-12_01-webFPGA-bitstream-1.png)  
 
+Seleccionamos el fichero a cargar. Por ejemplo test0.bin. Nos aparece en la interfaz
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-12_02-webFPGA-bitstream-2.png)  
+
+Y ahora apretamos en el botón de **programar flash!!**. Tras unos segundos ya lo tenemos cargado!!!! Increible!!!!
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-12_03-webFPGA-bitstream-3.png)  
+
+Cuando la barra llega al 100%, ¡¡Tenemos nuestro diseño cargado y lo vemos en la placa!!!
+
+
+
 
 
 
