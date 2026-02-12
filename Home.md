@@ -1349,6 +1349,13 @@ Ahora pinchamos en Grabar Byte, que por defecto graba el valor 0xAA. Al hacerlo 
 
 ¡Ya funciona la carga de Bitstreams desde el móvil!!! ¡¡Vaaaaamos!!. Previamente hay que tener descargados en el dispositivo los bitstreams de prueba, que se quieren grabar. Por ejemplo estos: [test0.bin](https://github.com/Obijuan/Web-iceprog/raw/refs/heads/main/wiki/openfpgaloader-tests/test0.bin), [test7.bin](https://github.com/Obijuan/Web-iceprog/raw/refs/heads/main/wiki/openfpgaloader-tests/test7.bin)  
 
+Al conectarse aparece en la parte inferior la zona para realizar la carga del bitstream. El primer paso es seleccionar el fichero .bin que previamente hemos descargado. Pinchamos en **Seleccionar archivo .bin**
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-12_01-webFPGA-bitstream-1.png)  
+
+
+
+
 🚧 TODO  🚧
 
 
