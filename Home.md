@@ -1220,9 +1220,9 @@ Así que voy a seguir el enfoque de modifcar test-01.js (que sí funciona), adap
 
 ## Lunes, 10-Febrero-2026
 
-## WebFPGA-tools
+### WebFPGA-tools
 
-### Borrado de la flash
+#### Borrado de la flash
 
 Sigo avanzando con test-03.js. El log que sale es:
 
@@ -1341,6 +1341,13 @@ Ahora pinchamos en Grabar Byte, que por defecto graba el valor 0xAA. Al hacerlo 
 
 ¡¡FUNCIONA!!! Y también en el móvil, claro...
 
+## Jueves, 12-Febrero-2026
+
+### WebFPGA-tools-02
+
+#### Programación de Bitstream!
+
+¡Ya funciona la carga de Bitstreams desde el móvil!!! ¡¡Vaaaaamos!!. Previamente hay que tener descargados en el dispositivo los bitstreams de prueba, que se quieren grabar. Por ejemplo estos: [test0.bin](https://github.com/Obijuan/Web-iceprog/raw/refs/heads/main/wiki/openfpgaloader-tests/test0.bin), [test7.bin](https://github.com/Obijuan/Web-iceprog/raw/refs/heads/main/wiki/openfpgaloader-tests/test7.bin)  
 
 🚧 TODO  🚧
 
