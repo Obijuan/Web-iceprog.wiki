@@ -1363,6 +1363,10 @@ Y ahora apretamos en el botón de **programar flash!!**. Tras unos segundos ya l
 
 Cuando la barra llega al 100%, ¡¡Tenemos nuestro diseño cargado y lo vemos en la placa!!!
 
+En este vídeo de youtube se muestra un ejemplo de funcionamiento:
+
+https://www.youtube.com/watch?v=7_VkrUD0990
+
 
 
 
