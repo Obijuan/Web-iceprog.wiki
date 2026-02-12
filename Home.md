@@ -1365,10 +1365,8 @@ Cuando la barra llega al 100%, ¡¡Tenemos nuestro diseño cargado y lo vemos en
 
 En este vídeo de youtube se muestra un ejemplo de funcionamiento:
 
-https://www.youtube.com/watch?v=7_VkrUD0990
 
-
-
+[![Click to see the youtube video](http://img.youtube.com/vi/7_VkrUD0990/0.jpg)](https://www.youtube.com/watch?v=7_VkrUD0990)   
 
 
 
