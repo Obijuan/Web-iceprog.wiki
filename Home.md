@@ -1368,6 +1368,14 @@ En este vídeo de youtube se muestra un ejemplo de funcionamiento:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/7_VkrUD0990/0.jpg)](https://www.youtube.com/watch?v=7_VkrUD0990)   
 
+Esta es la situación de partida, con el bitstream `test0.bin` cargado. Se puede ver que el LED0 está encendido
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-12_04-webFPGA-bitstream-4.jpg)  
+
+Ahora le damos a cargar el bitstream `test7.bin`. Cuando la barra de progreso llega al 100%, podemos ver cómo ahora es el led7 el que está encendido:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-12_05-webFPGA-bitstream-5.jpg)   
+
 
 
 🚧 TODO  🚧
