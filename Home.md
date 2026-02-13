@@ -1388,7 +1388,8 @@ En esta nueva versión metemos 2 botones de programación directa: blinky0 y bli
 
 En este **vídeo de Youtube** se muestra en acción:
 
-(video)  
+[![Click to see the youtube video](http://img.youtube.com/vi/eoOdnyZOr0s/0.jpg)](https://www.youtube.com/watch?v=eoOdnyZOr0s)   
+
 
 🚧 TODO  🚧
 
