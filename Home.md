@@ -1390,6 +1390,9 @@ En este **vídeo de Youtube** se muestra en acción:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/eoOdnyZOr0s/0.jpg)](https://www.youtube.com/watch?v=eoOdnyZOr0s)   
 
+#### Verificación
+
+La última parte que queda es la verificación, para estar 100% seguros de que el bitstream se ha grabado correctamente. Lo voy a hacer en varias partes. Primero vamos a refactorizar el ejemplo inicial, para dividirlo en funciones: test-05.js
 
 🚧 TODO  🚧
 
