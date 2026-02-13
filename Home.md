@@ -1376,7 +1376,19 @@ Ahora le damos a cargar el bitstream `test7.bin`. Cuando la barra de progreso ll
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-12_05-webFPGA-bitstream-5.jpg)   
 
+## Viernes, 13-Febrero-2026
 
+### WebFPGA-tools-03
+
+#### Programación de Bitstream!
+
+En esta nueva versión metemos 2 botones de programación directa: blinky0 y blinky7. Es una pasada porque ahora se pueden grabar cosas muy rápidamente!!!! Este programa ya MOLA MUCHO!!!
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-13_01-webFPGA-blinkies-1.png)  
+
+En este **vídeo de Youtube** se muestra en acción:
+
+(video)  
 
 🚧 TODO  🚧
 
