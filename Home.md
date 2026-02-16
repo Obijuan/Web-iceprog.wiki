@@ -1408,6 +1408,8 @@ Este es el escenario montado. Es necesario colocar la Multimedia shield a la Alh
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-16_02-fpga-retrohub-2.jpg)  
 
+[![Click to see the youtube video](http://img.youtube.com/vi/AOVAWSmQFgc/0.jpg)](https://www.youtube.com/watch?v=AOVAWSmQFgc)   
+
 
 
 
