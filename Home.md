@@ -1394,6 +1394,23 @@ En este **vídeo de Youtube** se muestra en acción:
 
 La última parte que queda es la verificación, para estar 100% seguros de que el bitstream se ha grabado correctamente. Lo voy a hacer en varias partes. Primero vamos a refactorizar el ejemplo inicial, para dividirlo en funciones: test-05.js
 
+## Lunes, 16-Febrero-2026
+
+### FPGA RetroHub
+
+Hoy he hecho la aplicación FPGA-Retrohub, que permite seleccionar el sistema retro sólo con un botón
+
+Esta es la interfaz en una tablet:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-16_01-fpga-retrohub-1.png)  
+
+Este es el escenario montado. Es necesario colocar la Multimedia shield a la Alhambra-II. Se conecta a un monitor VGA y a un teclado PS2:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-16_02-fpga-retrohub-2.jpg)  
+
+
+
+
 🚧 TODO  🚧
 
 
