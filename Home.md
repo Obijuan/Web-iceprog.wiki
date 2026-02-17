@@ -1428,6 +1428,57 @@ He descubierto algo del comportamiento del FTDI. Si se le piden 256 bytes y devu
 
 OK.. parece que este enfoque funciona. Se lee el bitstream completo de la flash, y una vez leido se contrasta con el contenido del bitstream del fichero. He hecho un par de pruebas y de momento está funcionando muy bien. No tarda demasiado tiempo en hacer la verificación
 
+LISTO!! El programa test-05.js lo damos por finalizado! Ya verifica de puta madre!!!
+
+Así es como queda el log final:
+
+```bash
+USB abierto
+✅ MPSSE: INIT: OK!
+✅FLASH-ID:  0xef 0x40 0x16 0x0
+Cdone: low
+File: C:\fakepath\test7.bin
+Length: 135100
+erase 64kB sector at 0x0..
+erase 64kB sector at 0x10000..
+erase 64kB sector at 0x20000..
+✅Erase
+Length: 135100
+Total 256 bytes blocks: 527
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+✅Program
+* Leyendo bitstream de la flash...135100 bytes
+  -Leidos: 0
+  -Leidos: 12800
+  -Leidos: 25597
+  -Leidos: 38382
+  -Leidos: 51182
+  -Leidos: 63978
+  -Leidos: 76705
+  -Leidos: 89423
+  -Leidos: 102223
+  -Leidos: 115016
+  -Leidos: 127785
+  -Leidos: 135100
+* Verificando...
+✅Verify: OK!
+FLASH: Power down...
+Configurando FPGA...
+cdone: high
+✅FPGA Lista!
+Bye.
+```
+
 
 🚧 TODO  🚧
 
