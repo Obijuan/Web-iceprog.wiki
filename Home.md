@@ -1496,6 +1496,7 @@ En esta apliación, que es la continuación de la anterior, vamos a comunicarnos
 
 El spi se utiliza por el interfaz 0 (A). En la primera prueba he "reclamado" la interfaz 1 (B), y ha funcionado. No se ha producido ningún error y en la estructura interna de device veo la propiedad claim=true... así que parece que todo bien de momento
 
+wow! He hecho una primera prueba rápida de enviar un carácter desde el PC al ftdi... y ¡se enciende el LED TX de transmisiones! Es decir, la FPGA está recibiendo algo por el pin serie (rx)!!! Todavía no sé si se ha configurado bien la transmisión, y si se va a recibir algo... pero está vivo!!!!
 
 🚧 TODO  🚧
 
