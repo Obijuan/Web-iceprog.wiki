@@ -1418,7 +1418,7 @@ También funciona en el móvil:
 
 ## Lunes, 17-Febrero-2026
 
-### WebFPGA-tools-03
+### WebFPGA-tools-04
 
 #### Verificación
 
@@ -1478,6 +1478,12 @@ cdone: high
 ✅FPGA Lista!
 Bye.
 ```
+Como ya está listo el test-05.js, Pasamos ahora al **WebFPGA-tools-04**. Incluimos un checkbox de verificación, que por defecto está activo. Al cargar un programa automáticamente se realiza la verificación, y se muestra en la barra de progreso
+
+Estas es la interfaz:
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-17_01-webFPGA-verify-1.png)   
+
 
 
 🚧 TODO  🚧
