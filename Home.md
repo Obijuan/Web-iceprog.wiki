@@ -1426,6 +1426,7 @@ Retomo la verificación, que no consigo que funcione. Hay problemas al leer... p
 
 He descubierto algo del comportamiento del FTDI. Si se le piden 256 bytes y devuelve menos, en la próxima lectura va a incluir los bytes que faltan, y luego los nuevos pedidos... Esto tiene sentido. De momento lo he tuneado borrando los buffers antes de cada lectura. Voy a ir de momento por este camino, que no es el óptimo, pero quiero poder leer toda la memoria y verificarla. Luego lo optimizamos...
 
+OK.. parece que este enfoque funciona. Se lee el bitstream completo de la flash, y una vez leido se contrasta con el contenido del bitstream del fichero. He hecho un par de pruebas y de momento está funcionando muy bien. No tarda demasiado tiempo en hacer la verificación
 
 
 🚧 TODO  🚧
