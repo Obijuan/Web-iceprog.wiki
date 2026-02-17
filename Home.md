@@ -1490,6 +1490,12 @@ Con esto queda finalizada esta parte de acceso al webusb para programar la flash
 
 Para el futuro: Estaría bien meter dentro de la propia biblioteca ftdi.js el acceso también al puerto serie, y poder realizar comunicaciones serie con los circuitos de la FPGA. Esta parte es complicada, y no tengo claro si funcionará con el móvil, pero es una línea interesante para seguir
 
+### WebFPGA-tools-05
+
+En esta apliación, que es la continuación de la anterior, vamos a comunicarnos con la FPGA por el puerto serie. La idea es aprender, a base de prueba y error. No tengo claro si lo conseguiré, pero bueno... hay que intentarlo!
+
+
+
 🚧 TODO  🚧
 
 
