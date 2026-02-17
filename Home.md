@@ -1500,6 +1500,16 @@ wow! He hecho una primera prueba rápida de enviar un carácter desde el PC al f
 
 Funciona!! En ambas direcciones... a 115200 baudios!! Es la caña!!!!
 
+Y en el movil también ha funcionado!!!! Increible!!!!!! :-)
+
+En este pantallazo se ve en el navegador. El texto de "Hola! Soy tu Alhambra-II :-)" lo ha enviado el circuito de la Alhambra. El text 123 se ha enviado hacia la Alhambra, y esta ha hecho eco, mostrándose en la pantalla...
+
+![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-17_02-webFPGA-uart-1.png)  
+
+Funciona muy bien... Solo hay un problema detectado, y es que si se escribe en la caja un texto de más de un carácter, se recibe el primero y luego cosas extrañas. Es posible que sea por el sistema de eco de la alhambra... el receptor es muy antiguo... En los leds sí que se ve el último número introducido, por lo que la transmisión es correcta... Estoy casi seguro de que lo que falla es el eco (vamos, el circuito de la alhambra)
+
+
+
 🚧 TODO  🚧
 
 
