@@ -1498,6 +1498,8 @@ El spi se utiliza por el interfaz 0 (A). En la primera prueba he "reclamado" la 
 
 wow! He hecho una primera prueba rápida de enviar un carácter desde el PC al ftdi... y ¡se enciende el LED TX de transmisiones! Es decir, la FPGA está recibiendo algo por el pin serie (rx)!!! Todavía no sé si se ha configurado bien la transmisión, y si se va a recibir algo... pero está vivo!!!!
 
+Funciona!! En ambas direcciones... a 115200 baudios!! Es la caña!!!!
+
 🚧 TODO  🚧
 
 
