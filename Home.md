@@ -1424,6 +1424,10 @@ También funciona en el móvil:
 
 Retomo la verificación, que no consigo que funcione. Hay problemas al leer... parece que no se está leyendo la información correctamente. Lo que voy a hacer es un bucle para leer los 256 primeros bytes. Siempre se debería leer lo mismo...
 
+He descubierto algo del comportamiento del FTDI. Si se le piden 256 bytes y devuelve menos, en la próxima lectura va a incluir los bytes que faltan, y luego los nuevos pedidos... Esto tiene sentido. De momento lo he tuneado borrando los buffers antes de cada lectura. Voy a ir de momento por este camino, que no es el óptimo, pero quiero poder leer toda la memoria y verificarla. Luego lo optimizamos...
+
+
+
 🚧 TODO  🚧
 
 
