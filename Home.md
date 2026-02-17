@@ -1416,8 +1416,13 @@ También funciona en el móvil:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-16_03-fpga-retrohub-3.jpg)  
 
+## Lunes, 17-Febrero-2026
 
+### WebFPGA-tools-03
 
+#### Verificación
+
+Retomo la verificación, que no consigo que funcione. Hay problemas al leer... parece que no se está leyendo la información correctamente. Lo que voy a hacer es un bucle para leer los 256 primeros bytes. Siempre se debería leer lo mismo...
 
 🚧 TODO  🚧
 
