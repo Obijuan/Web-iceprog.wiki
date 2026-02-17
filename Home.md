@@ -1484,7 +1484,11 @@ Estas es la interfaz:
 
 ![](https://github.com/Obijuan/Web-iceprog/blob/main/wiki/web-iceprog/2026-02-17_01-webFPGA-verify-1.png)   
 
+Confirmado que funciona en el chrome remoto y también en el móvil!!!
 
+Con esto queda finalizada esta parte de acceso al webusb para programar la flash de la FPGA
+
+Para el futuro: Estaría bien meter dentro de la propia biblioteca ftdi.js el acceso también al puerto serie, y poder realizar comunicaciones serie con los circuitos de la FPGA. Esta parte es complicada, y no tengo claro si funcionará con el móvil, pero es una línea interesante para seguir
 
 🚧 TODO  🚧
 
