@@ -1494,6 +1494,7 @@ Para el futuro: Estaría bien meter dentro de la propia biblioteca ftdi.js el ac
 
 En esta apliación, que es la continuación de la anterior, vamos a comunicarnos con la FPGA por el puerto serie. La idea es aprender, a base de prueba y error. No tengo claro si lo conseguiré, pero bueno... hay que intentarlo!
 
+El spi se utiliza por el interfaz 0 (A). En la primera prueba he "reclamado" la interfaz 1 (B), y ha funcionado. No se ha producido ningún error y en la estructura interna de device veo la propiedad claim=true... así que parece que todo bien de momento
 
 
 🚧 TODO  🚧
